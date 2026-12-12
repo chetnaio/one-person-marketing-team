@@ -1,0 +1,31 @@
+# Changelog
+
+## 0.4.0 (2026-12-12)
+
+New pack: **gtm-engineering-skills**, 8 skills and 3 scripts from the signal-based outbound, DM and tracking systems I built as a solo growth hire.
+
+- `icp-signal-map`: ICP as pass/fail gates plus a ladder of dated public buying signals, points weighted by closed-won deals.
+- `signal-lead-list`: accounts pulled from signals first, then gates, de-dupe, a verified-email waterfall, scores and tiers.
+- `cold-email-sequence`: a 4-touch signal-led sequence and the sending plan (domains, inboxes, ramp, authentication, stop rules).
+- `dm-outreach-system`: Instagram, LinkedIn or X DMs: 3-message opener, reply to booked, capacity and a weekly read.
+- `community-demand-mining`: Reddit and forum demand themes with verbatim quotes, threads that rank or get cited, replies a person posts.
+- `tracking-plan`: one UTM convention, a short event list, server-side money events, a tool map and a verification log.
+- `attribution-reconcile`: platforms vs analytics vs billing, the causes of the gap, blended CAC and a per-channel range.
+- `gtm-stack-audit`: a traced test lead with timed handoffs, leaks, tool verdicts, owners and the top three fixes.
+- Scripts: `signal_score.py`, `inbox_math.py`, `utm_lint.py`.
+
+## 0.3.1 (2026-12-12)
+
+- `technical-seo-check` 0.3.0: rebuilt from scratch: money path first, five gates with a 100-point gate score, a per-engine AI access grid, P1 to P4 fix tiers, a noise filter.
+
+## 0.3.0 (2026-12-12)
+
+- `technical-seo-check` 0.2.0: now a full SEO + AI-readiness audit. Checks in the order engines work, evidence for every finding, bot-wall guard, per-bot edge probes, raw vs rendered, two separate scores with caps, fixes ranked by impact × reach ÷ effort, J-numbered jobs with owners and "done when", a fix prompt for coding agents, and a never-report list.
+- `ai-visibility-audit` 0.2.0: Phase 0 per-engine readiness matrix, kept apart from measured visibility; 3+ runs for top questions.
+- `aeo-page-optimizer` 0.2.0: hidden-content and snippet-control checks, answer in the first ~150 words, no chunking, honest dates.
+- `marketing-ground-rules` 0.1.1: no-evidence-no-finding rule; `search-facts.md` refreshed (Search generative AI control, Google's AI guide, Cloudflare defaults, Anthropic's three bots).
+- `scripts/crawl_check.py`: host variants, 14 bots with roles, `--probe` edge test vs a browser control, snippet controls, JS-shell and bot-wall detection, TTFB and HTML size.
+
+## 0.2.0 (2026-11-21)
+
+First release of Growth Skills: 24 skills, 7 scripts.

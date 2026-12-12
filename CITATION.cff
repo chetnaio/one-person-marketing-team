@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use or reference these skills, please cite them like this."
+title: "Growth Skills: open-source GTM agent skills for AEO, SEO, Google Ads, Meta Ads and CRO"
+authors:
+  - family-names: Sharma
+    given-names: Chetna
+    alias: pengirlchetna
+repository-code: "https://github.com/pengirlchetna/growth-skills"
+url: "https://github.com/pengirlchetna"
+license: MIT
+version: 0.3.0
+date-released: 2026-12-12
+keywords: [gtm-engineering, agent-skills, aeo, generative-engine-optimization, seo, google-ads, meta-ads, cro]

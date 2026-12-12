@@ -1,0 +1,51 @@
+---
+name: google-ads-campaign-build
+description: Plans a new Google Ads campaign end to end (Search first, then Performance Max or Demand Gen when there is signal): goal and conversion setup, budget that can learn, structure by intent, keyword themes and match types, negatives from day one, RSA assets, extensions, bid strategy path and a 30-day review plan. Everything is built paused for a person to launch. Use when someone says set up Google Ads, launch a search campaign, start Google ads for my product, or plan a PMax campaign.
+when_to_use: set up google ads, new google campaign, launch search campaign, google ads plan, start pmax, google ads structure, google ads for saas
+argument-hint: "[product] [goal] [daily budget] [target CPA] [country]"
+version: 0.1.0
+---
+
+# Google Ads campaign build
+
+Load `../marketing-ground-rules/SKILL.md` and read `./brand/` if it exists.
+
+## Phase 1. Can this learn?
+
+- **One conversion that matters**, tracked once (signup, trial, purchase, demo). Enhanced conversions on.
+- **Budget check**: daily budget ≥ ~2× target CPA, or smart bidding never gets enough conversions. If not,
+  say so and propose fewer keywords, a cheaper conversion step, or a bigger budget.
+- **Under ~30 conversions a month: one campaign**, not five.
+
+## Phase 2. Structure by intent
+
+| Campaign | What | When |
+|---|---|---|
+| Brand | Your name and product names, exact and phrase | Always, small budget, protects the brand |
+| Non-brand high intent | "[category] tool", "[job] software", "[competitor] alternative" | The first money campaign |
+| Performance Max / Demand Gen | Wider reach with assets and audience signals | Only after ~30+ conversions a month |
+
+Ad groups = keyword themes of 5 to 15 tightly related keywords. Phrase and exact first; Broad match only
+with smart bidding and conversion history.
+
+## Phase 3. Keywords and negatives
+
+From `seo-keyword-plan` or a fresh list: commercial and transactional intent only. Day-one negatives:
+jobs, careers, free (unless you have a free plan), course, tutorial, what is, salary, login (for competitors).
+
+## Phase 4. Ads and assets
+
+`ad-copy-variants` for 15 headlines and 4 descriptions per ad group. Sitelinks (4+), callouts, structured
+snippets, image assets and the logo. The landing page headline repeats the ad group's theme.
+
+## Phase 5. Bids and review plan
+
+Start on Maximize Conversions (or Maximize Clicks with a CPC cap for a brand-new account), move to target CPA
+after ~30 conversions in 30 days, set near the actual CPA. Review on day 7 (search terms, negatives), day 14
+(ad strength, landing page), day 30 (bid strategy, budget shift). No big edits in the first 7 days.
+
+## Output
+
+`./campaigns/google/<campaign>-build.md`: conversion and budget check · campaign table · ad groups with
+keywords and match types · negatives · RSA assets per ad group · extensions · bid path · 30-day plan.
+Everything is set up **paused**.

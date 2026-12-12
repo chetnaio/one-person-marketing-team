@@ -1,0 +1,49 @@
+---
+name: ai-answer-monitor
+description: Re-runs a frozen panel of buyer questions in ChatGPT, Perplexity, Gemini and AI Overviews on a schedule (weekly or monthly), diffs answers against the last run, and flags new wrong facts, lost or won mentions, and new competitors, then drafts the correction (publisher email, FAQ entry, changelog or docs line). Use when someone asks to monitor AI answers, track brand mentions in ChatGPT, weekly AEO report, or "what is ChatGPT saying about us now".
+when_to_use: monitor ai answers, track chatgpt mentions, weekly aeo report, brand answer monitoring, ai mentions tracking, llm brand monitoring, what does chatgpt say about us
+argument-hint: "[path to frozen question set] [engines]"
+version: 0.1.0
+---
+
+# AI answer monitor
+
+Load `../marketing-ground-rules/SKILL.md` first.
+
+## Setup (once)
+
+Take the frozen question set from the latest `ai-visibility-audit` (or build 10 to 15 with its
+Phase 2). Always include the **fact panel**, the questions where wrong answers cost money:
+
+- "What is <brand>?" · "How much does <brand> cost?" · "Does <brand> have <key feature / API / free plan>?"
+- "<brand> vs <top competitor>" · "<brand> alternatives" · "Is <brand> safe / legit?"
+
+Save as `./campaigns/ai-search/panel.md` with a **truth sheet**: the correct answer for each fact
+question, with its source page.
+
+## Each run
+
+1. Capture each question on each engine (pasted answers, browser, API, or retrieval proxy, labeled).
+2. Score each answer CITED / MENTIONED / ABSENT / NOT OBSERVED for the brand and competitors.
+3. Compare to the truth sheet: flag every wrong fact (price, features, availability, founding, positioning).
+4. Diff against the last run. Report only changes:
+   - Won or lost a mention/citation (question, engine).
+   - New wrong fact, or an old one fixed.
+   - A new competitor appearing.
+   - A new top cited source.
+5. Trace each wrong fact to its likely source: an old comparison post, a stale directory, our own
+   outdated docs page, a Reddit thread. Search for the wrong phrase.
+6. Draft the fix (never send it): a correction email to the publisher, a docs/FAQ entry that states
+   the truth in one liftable sentence, a changelog line with a date.
+
+## Output
+
+`./campaigns/ai-search/monitor-<date>.md`: one-line read ("Lost Perplexity on 2 comparison questions;
+ChatGPT still says no API, traced to a 2024 G2 post"), the changes table, wrong facts with drafted fixes,
+and the trend (named in N of M observed answers, run over run). Remember citations churn heavily week to
+week: call something a trend only after it holds for 2+ runs.
+
+## Scheduling
+
+Pairs with a weekly routine (Monday morning). The run needs no questions: it reads `panel.md` and the
+last monitor file.

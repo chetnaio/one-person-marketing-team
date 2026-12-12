@@ -1,0 +1,21 @@
+{
+  "name": "growth-skills",
+  "owner": {
+    "name": "Chetna Sharma"
+  },
+  "description": "Growth Skills by Chetna Sharma: Every skill in one pack: AEO, SEO, Google Ads, Meta Ads and conversion.",
+  "plugins": [
+    {
+      "name": "growth-skills",
+      "source": "./",
+      "description": "Growth Skills by Chetna Sharma: Every skill in one pack: AEO, SEO, Google Ads, Meta Ads and conversion.",
+      "version": "0.3.0",
+      "keywords": [
+        "marketing",
+        "agent-skills",
+        "runable",
+        "growth"
+      ]
+    }
+  ]
+}
