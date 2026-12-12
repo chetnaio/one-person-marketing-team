@@ -3,7 +3,7 @@ name: tracking-plan
 description: Writes the tracking plan a GTM team can trust: one UTM convention with allowed values, the 8 to 15 events that matter from first visit to paid (names, properties, where each fires, which tool owns it), how they map to GA4, ad pixels and the CRM, and a lint check for links that break the convention. Use when someone asks for a tracking plan, UTM rules, event naming, GA4 or GTM setup, pixel and CAPI events, "our attribution is a mess", or before launching paid channels.
 when_to_use: tracking plan, UTM convention, UTM builder, event naming, analytics setup, GA4 events, GTM container, Google Tag Manager, Meta pixel events, CAPI, Segment tracking plan, PostHog events, attribution is a mess
 argument-hint: "[site or app] [channels in use] [tools: GA4, GTM, pixel, CRM, product analytics]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Tracking plan
@@ -75,3 +75,22 @@ An event nobody has seen fire is marked `unverified`.
 log) and `./campaigns/tracking/utm-values.csv`.
 
 End with one line: the read (how many events are verified end to end) and one move.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Tracking plan before we launch paid."
+
+```markdown
+UTM rule: utm_source ∈ {google, meta, linkedin, newsletter} · utm_medium ∈ {cpc, paid_social, email} · lowercase, no spaces
+| Event | Fires when | Owner | GA4 | Meta | CRM |
+| sign_up | account created (server) | backend | sign_up | CompleteRegistration (pixel + CAPI, shared event_id) | lead |
+| first_deck | first deck saved | app | first_deck | custom | activation |
+utm_lint.py on 312 live links: 41 break the rule (list attached).
+```
+
+## What it won't do
+
+- It writes the plan and checks links; an engineer implements the events.
+- "Prove it fires" needs a test session in each tool, not just a read of the code.

@@ -3,7 +3,7 @@ name: attribution-reconcile
 description: Reconciles what the ad platforms, analytics and the CRM or billing each claim for the same period, explains the gaps (double counting, view-through, windows, missing UTMs, dark social), adds a "how did you hear about us" read, and gives one blended number per channel the team can budget on. Use when the numbers don't match, Meta and Google both claim the same sales, someone asks which channel really works, wants CAC by channel, blended CAC, or asks if ads are actually driving revenue.
 when_to_use: numbers don't match, attribution, which channel works, CAC by channel, blended CAC, MER, Meta and Google both claim, platform overreporting, self-reported attribution, how did you hear about us, is paid working, incrementality
 argument-hint: "[period] [exports: ad platforms, GA4, CRM or billing]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Attribution reconcile
@@ -61,3 +61,22 @@ Give the team a working view, labelled ESTIMATED:
 the per-channel range and the one test to run.
 
 End with one line: the read (which channel is most over-claimed) and one move.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Meta and Google both claim our November sales. What's real?"
+
+```markdown
+| Channel | Platform says | CRM first touch | "How did you hear" | Budget on |
+| Meta | 212 | 96 | 31% of 180 answers | 110 |
+| Google | 188 | 141 | 24% | 145 |
+| Sum | 400 | 262 actual paid | | 262 |
+Why the gap: Meta counts 1-day view; 74 sales claimed by both.
+```
+
+## What it won't do
+
+- Blended numbers are a budgeting tool, not proof of incrementality. Only a holdout test proves that.
+- Needs CRM or billing data; platform numbers alone can't be reconciled.

@@ -3,7 +3,7 @@ name: aeo-page-optimizer
 description: Rewrites an existing page so AI answers (ChatGPT, Perplexity, AI Overviews) can lift and cite it. Adds answer-first blocks under question headings, original data, named quotes and sources, consistent entity names, a visible updated date, Organization and Person schema, and checks crawler access and server rendering. Use when someone says optimize this page for AI, make this citable, AEO this article, add answer blocks, or after ai-visibility-audit finds a "page not liftable".
 when_to_use: optimize for ai answers, aeo optimize, make page citable, answer blocks, get cited by chatgpt, geo optimize content, llm optimize page
 argument-hint: "[URL or pasted page] [target questions]"
-version: 0.2.0
+version: 0.3.0
 ---
 
 # AEO page optimizer
@@ -42,3 +42,26 @@ Fix before you build: improving two pages that already rank is often the best mo
 
 The rewritten page (or a diff: section · before · after · why), the JSON-LD block, and an
 acceptance check per question ("re-ask in 3–4 weeks; pass = CITED or MENTIONED in 2 of 3 engines").
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Rewrite our 'What is a pitch deck' post so AI answers can quote it."
+
+```markdown
+### Before (first 60 words)
+In today's world, startups need to stand out. A pitch deck is one of the many tools...
+
+### After: answer-first block under "What is a pitch deck?"
+A pitch deck is a 10 to 15 slide presentation founders use to raise money. It covers the
+problem, the product, the market, traction, the team and the ask...
+
+Changes: answer moved to the top (52 words) · 3 headings rewritten as the questions buyers ask ·
+added the dated "median deck length" stat with its source · author line and updated date visible.
+```
+
+## What it won't do
+
+- It makes a page easier to lift; it can't make an engine cite a page that doesn't rank or isn't crawled. Run technical-seo-check first if unsure.
+- It won't invent stats or quotes to make a passage "data rich". Missing proof goes in "To make this true".

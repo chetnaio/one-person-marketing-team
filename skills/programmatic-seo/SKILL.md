@@ -3,7 +3,7 @@ name: programmatic-seo
 description: Plans programmatic SEO, generating hundreds to thousands of genuinely useful pages from data a company already owns (integrations, pairs, use cases, templates, languages, user-made content, free tools), using seven page patterns with public examples (Zapier, Clay, Composio, Gamma, Mintlify, HeyGen, HubSpot) to study. Scores the patterns, designs the 1 to 3 that fit (URL pattern, template, unique data per page, internal links), and sets a rollout with kill rules and AI-citation checks. Use when someone says programmatic SEO, pages at scale, template pages, "[X] for [Y]" pages, integration pages, or "how did Zapier get so much traffic".
 when_to_use: programmatic seo, pseo, pages at scale, template pages, integration pages, use case pages, comparison pages at scale, alternatives pages, landing pages for every
 argument-hint: "[product] [the data it owns]"
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Programmatic SEO
@@ -57,3 +57,21 @@ Canonical rule: A+B and B+A are one page
 
 Business data inventory · scored plays table · design cards · rollout plan · question list ·
 risks (thin content, duplicate pairs, index bloat) with the kill rule for each.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Which programmatic play fits a product whose users publish decks and sites?"
+
+```markdown
+**Play:** public gallery pages from user-published work (one page per published deck, opt-in only).
+**Why it fits:** you already have the data; each page answers "<topic> presentation example".
+**Gate before scale:** 50 pages live, indexed rate 60%+ in Search Console after 4 weeks, else stop.
+**Thin-page guard:** every page needs 150+ words of unique text and real content beyond the template.
+```
+
+## What it won't do
+
+- Pages at scale only work when each page has something unique. Template-only pages get filtered out.
+- It plans and drafts templates; it doesn't publish thousands of pages without a person signing off.

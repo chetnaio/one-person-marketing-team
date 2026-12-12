@@ -3,7 +3,7 @@ name: meta-ads-campaign-build
 description: Plans a new Meta (Facebook and Instagram) campaign that can exit the learning phase: objective and optimisation event, Pixel plus Conversions API, a budget the account can judge, simple structure (one prospecting ad set with broad targeting or Advantage+, one retargeting), creative as the targeting with 3+ real concepts, naming, UTMs and a 14-day review plan. Built paused. Use when someone says set up Meta ads, launch Facebook or Instagram ads, start ads for my app, or plan an Advantage+ campaign.
 when_to_use: set up meta ads, launch facebook ads, instagram ads plan, new meta campaign, advantage plus setup, facebook ads for saas, meta ads structure
 argument-hint: "[product] [goal] [daily budget] [target CPA] [country]"
-version: 0.1.1
+version: 0.2.0
 ---
 
 # Meta Ads campaign build
@@ -47,3 +47,21 @@ at a time to avoid resetting learning. Watch fatigue with `creative-fatigue-chec
 
 `./campaigns/meta/<campaign>-build.md`: signal and budget check · structure table · audiences and exclusions ·
 creative list with cell IDs · names and UTMs · review plan. Everything is set up **paused**.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Facebook and Instagram setup for our AI video tool, ₹5,000 a day."
+
+```markdown
+1 campaign (Sales, Advantage+ placements) · 1 broad ad set (India, 22-45, no interests) ·
+3 concepts × 2 formats = 6 ads · Budget check: ₹5,000/day at ~₹900 CPA ≈ 39 conversions a week,
+under the ~50 to exit learning, so optimise for Add to cart for the first 2 weeks.
+Names: META_SALES_IN_BROAD_2412 · UTMs on every ad · Built paused.
+```
+
+## What it won't do
+
+- CPA is an estimate until the first week's data.
+- Never launches; a person turns it on.

@@ -3,7 +3,7 @@ name: ai-answer-monitor
 description: Re-runs a frozen panel of buyer questions in ChatGPT, Perplexity, Gemini and AI Overviews on a schedule (weekly or monthly), diffs answers against the last run, and flags new wrong facts, lost or won mentions, and new competitors, then drafts the correction (publisher email, FAQ entry, changelog or docs line). Use when someone asks to monitor AI answers, track brand mentions in ChatGPT, weekly AEO report, or "what is ChatGPT saying about us now".
 when_to_use: monitor ai answers, track chatgpt mentions, weekly aeo report, brand answer monitoring, ai mentions tracking, llm brand monitoring, what does chatgpt say about us
 argument-hint: "[path to frozen question set] [engines]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # AI answer monitor
@@ -47,3 +47,22 @@ week: call something a trend only after it holds for 2+ runs.
 
 Pairs with a weekly routine (Monday morning). The run needs no questions: it reads `panel.md` and the
 last monitor file.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Run this week's AI answer check."
+
+```markdown
+## AI answers · week of 14 Dec · 12 questions, 11 observed (1 timed out: NOT OBSERVED)
+Moved: "best AI slide maker for founders" (Perplexity) ABSENT → MENTIONED, via the new Zapier roundup.
+Wrong fact, still live: ChatGPT says the free plan has 3 decks. Pricing page says 10.
+Drafted fix: one-line pricing FAQ answer, ready for review in ./campaigns/ai-search/fixes-1214.md
+```
+
+## What it won't do
+
+- Only as good as the frozen set: a new question added mid-series starts its own baseline.
+- Week-to-week moves of one or two answers are noise until they hold for 2 runs.
+- It drafts fixes; a person ships them.

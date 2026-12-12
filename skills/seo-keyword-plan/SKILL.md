@@ -3,7 +3,7 @@ name: seo-keyword-plan
 description: Builds a decided keyword and topic plan for a site, covering both Google searches and the long conversational questions people ask ChatGPT, Perplexity and AI Overviews. Seeds from six lenses, checks real demand cheaply (Google autocomplete, Search Console, a volume tool if connected), validates each topic family, and returns the one family to commit to now, a short NEXT list, and briefs. Use when someone asks for keyword research, an SEO plan, content strategy, what should we write about, or which topics to rank for.
 when_to_use: keyword research, seo plan, content plan, what should we blog about, topics to rank for, seo strategy, find keywords, content gaps, topic clusters
 argument-hint: "[site or product] [main buyer] [Search Console export, optional]"
-version: 0.2.0
+version: 0.3.0
 ---
 
 # SEO keyword plan
@@ -79,3 +79,23 @@ Only one family goes in Do now. Each queued family says which single piece of ev
 - What wasn't measured, named as gaps.
 
 Never enrich every keyword in the tail. If you're about to fetch results for every row, stop.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Keyword plan for an AI slide maker aimed at founders."
+
+```markdown
+**Commit to:** the "pitch deck" family. Highest buyer intent we can win with pages we already have.
+
+| Family | Example queries | Demand check | Intent | Page that owns it |
+| pitch deck | pitch deck template, investor deck examples | autocomplete 10/10, Trends steady | buy | /templates/pitch-deck (new) |
+| tool comparisons | gamma alternatives, beautiful.ai vs gamma | autocomplete 8/10 | switch | /compare/* |
+| AI questions | "how do I make a pitch deck with AI" | asked in 3 of 4 engines | learn → buy | /blog/ai-pitch-deck |
+```
+
+## What it won't do
+
+- Free demand checks (autocomplete, Trends, People Also Ask) give direction, not volumes. Volumes need a paid tool export.
+- It won't promise rankings; it picks where you can win first.

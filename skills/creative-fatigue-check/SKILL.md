@@ -3,7 +3,7 @@ name: creative-fatigue-check
 description: Checks which live Meta (or TikTok, YouTube, Google Demand Gen) ads are wearing out, using frequency, CTR and cost-per-result trends plus Meta's own delivery labels, and says which to refresh, how (new format on the winning angle first), and how many new ads the budget can actually judge. Use when someone says my ads are tired, performance is dropping on an old ad, frequency is high, creative fatigue, or "when should I refresh creatives".
 when_to_use: creative fatigue, ads are tired, frequency too high, refresh creatives, how often to make new ads, ad performance dropping over time, creative limited
 argument-hint: "[ads export or 'connected'] [daily budget] [target CPA]"
-version: 0.1.1
+version: 0.2.0
 ---
 
 # Creative fatigue check
@@ -51,3 +51,21 @@ including in your other campaigns.
 A table: ad · days live · frequency · CTR best → now · cost/result best → now · verdict
 (keep / watch / refresh format / new angle) · the brief for its replacement in one line.
 End with the creative brief list for the next batch, handed to `ad-testing-matrix`.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Which of my live ads are fatiguing?"
+
+```markdown
+| Ad | Days live | Frequency | CTR first 7d → last 7d | CPA trend | Call |
+| UGC_founder_v2 | 41 | 4.8 | 1.9% → 0.9% | +58% | replace this week |
+| Demo_static_3 | 22 | 2.1 | 1.4% → 1.3% | flat | keep |
+Budget can judge 2 new ads a week. Replacement brief: same angle, new hook and first frame.
+```
+
+## What it won't do
+
+- Needs daily ad-level data for at least 14 days.
+- A CTR drop with steady CPA is a watch, not a kill.

@@ -3,7 +3,7 @@ name: dm-outreach-system
 description: Designs a DM outreach system on Instagram, LinkedIn or X that books meetings: who to message, the 3-message opener, how replies turn into booked calls, how many accounts and messages a day stay inside platform limits, and the tracker that shows reply and booking rates by opener. Use when someone asks for DM outreach, Instagram DMs to brands or creators, LinkedIn DMs, a DM script, how to book demos from DMs, or why nobody replies to their DMs.
 when_to_use: DM outreach, Instagram DMs, LinkedIn DMs, X DMs, DM script, DM setter, book demos from DMs, social selling, nobody replies to my DMs, creator outreach DMs
 argument-hint: "[platform] [who you're messaging] [what you want them to do]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # DM outreach system
@@ -61,3 +61,21 @@ not its exact words, or it turns into a template again.
 follow-up, capacity plan per account, the tracker columns and this week's read.
 
 End with one line: the read (which opener earns replies) and one move.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Instagram DM system to book demos with D2C brands."
+
+```markdown
+Who: D2C brands posting 3+ reels a week with under 50k followers (run ads, no in-house editor).
+Opener 1: a specific compliment on one reel + one question about their editing. No pitch.
+Capacity: 25 new DMs a day per account, warm account only.
+Tracker: opener · sent · replied · booked; read weekly, kill an opener under 8% reply after 100 sends.
+```
+
+## What it won't do
+
+- Platform limits change; it stays well under them and never automates sending against the rules.
+- It writes and tracks; a person sends.

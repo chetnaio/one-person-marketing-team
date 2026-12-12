@@ -72,7 +72,7 @@ npx skills add pengirlchetna/growth-skills
 <p align="center"><a href="skills/social-post-scorer/SKILL.md"><img src="assets/cards/social-post-scorer.svg" width="49%" alt="social-post-scorer: A 100-point score and rewrite for X, LinkedIn and Threads, with AI-slop deductions"></a></p>
 
 <details>
-<summary><b>🧮 10 scripts do the maths</b>, plain Python with nothing to install</summary>
+<summary><b>🧮 11 scripts do the maths</b>, plain Python with nothing to install</summary>
 
 <br>
 
@@ -88,6 +88,7 @@ npx skills add pengirlchetna/growth-skills
 | `scripts/signal_score.py` | Scores and tiers a lead CSV from dated buying signals, with decay |
 | `scripts/suggest.py` | Free Google autocomplete demand check |
 | `scripts/utm_lint.py` | Checks links against your UTM convention and allowed values |
+| `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 </details>
 

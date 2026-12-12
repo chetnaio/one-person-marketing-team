@@ -3,7 +3,7 @@ name: cold-email-sequence
 description: Writes a short signal-led cold email sequence (3 to 4 touches) that a person would actually reply to, and the sending plan behind it: domains, inboxes, daily volume per inbox, authentication, unsubscribe and the stop rules that protect deliverability. Use when someone asks for cold emails, an outbound sequence, follow-ups, how many inboxes they need, why their emails land in spam, or how to send 1,000 emails a day safely.
 when_to_use: cold email, outbound sequence, email sequence, follow up emails, cold outreach copy, how many inboxes, sending domains, deliverability, emails going to spam, warm up, reply rate is low
 argument-hint: "[leads file or ICP] [offer] [emails per day you want]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Cold email sequence
@@ -67,3 +67,22 @@ the merge fields used, and the stop rules. Merge fields must exist in the leads 
 
 End with one line: the read (expected replies a week at the planned volume, labelled ESTIMATED)
 and one move (warm the inboxes today, or send tier A by hand first).
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Cold email sequence for agencies hiring a second paid-social buyer."
+
+```markdown
+Sending plan: 3 domains × 2 inboxes, 30 sends per inbox a day = 180/day after a 3-week warm-up. SPF, DKIM, DMARC set.
+Touch 1 (day 0): "Saw you're hiring a second Meta buyer (posted 4 Dec). Most agencies at that stage
+are drowning in creative requests. Worth a 10-minute look at how 3 agencies doubled output without the hire?"
+Stop rules: bounce > 2% or spam complaints > 0.1% on any inbox → pause that inbox.
+```
+
+## What it won't do
+
+- It drafts and plans; it never sends.
+- Volumes and warm-up are guides; the sender's own reputation data wins.
+- Follows the sender's local law (unsubscribe, sender identity, EU/UK rules).

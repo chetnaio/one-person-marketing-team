@@ -3,7 +3,7 @@ name: ai-visibility-audit
 description: Audits how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer a brand's buyer questions. Builds a frozen 10 to 15 question set, captures answers, scores the brand and 2 to 3 competitors as CITED, MENTIONED, ABSENT or NOT OBSERVED, finds wrong facts, diagnoses why the winners win, and returns a ranked fix plan. Use when someone says AEO, GEO, AI visibility, are we showing up in ChatGPT, LLM SEO, share of model, or why does ChatGPT recommend our competitor.
 when_to_use: aeo audit, geo audit, ai visibility, show up in chatgpt, llm seo, share of model, ai search audit, perplexity mentions, ai overviews citations, chatgpt recommends competitor
 argument-hint: "[brand] [domain] [category] [2-3 competitors]"
-version: 0.3.0
+version: 0.4.0
 ---
 
 # AI visibility audit
@@ -124,3 +124,33 @@ action · questions it addresses · who does it · acceptance check
 
 Open with the competitor the engines prefer and why, in a sentence a founder would repeat. Scores come later, if at all. Hand fixes to
 `aeo-page-optimizer` and `citation-source-gaps`; hand the frozen set to `ai-answer-monitor`.
+
+## Quick mode
+
+When someone says "quick check" or "just tell me if we show up": skip the full set. Run the entity
+probe plus the 3 category questions on 2 engines, and return one line per question
+(who gets named, are we CITED / MENTIONED / ABSENT) and the single biggest gap. About 5 minutes.
+Say it is a snapshot, not the audit.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Are we showing up in ChatGPT for AI presentation tools? We're Deckly, up against Gamma and Beautiful.ai."
+
+```markdown
+**What I found:** Gamma is named in 9 of 12 observed answers, Deckly in 2. Both Deckly mentions
+lean on one 2025 roundup; deckly.com itself is never cited.
+**What I recommend:** get onto the 3 roundups Perplexity cites most (see citation-source-gaps).
+Proof it worked: Deckly MENTIONED in 5+ of 12 on the next ai-answer-monitor run.
+
+| Entity | Overall | Category | Comparison | Problem | Brand |
+| Gamma | 9/12 | 4/4 | 3/3 | 2/3 | n/a |
+| Deckly | 2/12 | 0/4 | 1/3 | 0/3 | 1/2 |
+```
+
+## What it won't do
+
+- Answers change run to run and by location. This is a dated sample, never a ranking.
+- Without live engine access it falls back to retrieval proxy and model knowledge, labelled as such.
+- It can't see private chat histories or personalised answers.

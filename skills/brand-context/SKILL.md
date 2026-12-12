@@ -3,7 +3,7 @@ name: brand-context
 description: The start-here skill. Interviews briefly and reads the site to write ./brand/ files (product, buyer and their words, voice, proof, competitors, offers, ads rules) that every other skill in this pack reads, so nobody re-asks the same questions. Use first on a new brand or client, when someone says set up the brand, start here, onboard a client, or when another skill finds ./brand/ missing.
 when_to_use: start here, set up brand, new client onboarding, brand context, brand profile, who is our customer, voice guide, before any marketing task on a new brand
 argument-hint: "[brand name] [website]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Brand context (start here)
@@ -38,3 +38,22 @@ brand/
 - Verbatim buyer language beats your paraphrase. Keep quotes in quote marks with their source.
 - Every proof line has a source link or "told by <name>, <date>".
 - Update, don't rewrite: when another skill learns something, it appends here with a date.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Set up the brand files for Deckly."
+
+```markdown
+./brand/product.md  : what it does, plans and prices (from the pricing page, fetched 14 Dec)
+./brand/buyers.md   : 3 buyer types, with 12 quotes from G2 reviews and support tickets
+./brand/voice.md    : 5 do / 5 don't, from the 3 posts the founder picked as "sounds like us"
+./brand/proof.md    : 4 usable proof points, each with its source; 2 in "To make this true"
+./brand/competitors.md : Gamma, Beautiful.ai, Canva, with their own one-line pitch
+```
+
+## What it won't do
+
+- Only as current as its sources; re-run when pricing or positioning changes.
+- Leaves gaps marked instead of filling them with guesses.

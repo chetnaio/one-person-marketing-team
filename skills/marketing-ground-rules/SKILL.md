@@ -1,7 +1,7 @@
 ---
 name: marketing-ground-rules
 description: The shared rules every skill in this pack follows (claim gate, data labels, the "observed" denominator, never auto-publish or spend, dated facts). Load it first whenever any other skill in this repo runs, or when someone asks how these skills decide what is true.
-version: 0.1.2
+version: 0.2.0
 ---
 
 # Marketing ground rules
@@ -76,3 +76,16 @@ Lead with the answer and the one move. Tables for numbers. No framework names
 loses trust, so cut: "game-changer", "supercharge", "unlock", "here's the thing", "let that sink
 in", "in today's fast-paced world", posts that end in "Agree?", an emoji as the first character,
 and lists of three that exist only for rhythm.
+
+## Check a claim against its source
+
+Before any stat or quote with a link goes into a deliverable, run
+`python3 ../../scripts/claim_check.py draft.md`. It opens every linked page, checks the quoted text is
+really on it and that every number in the claim appears in the quote, and labels each claim
+VERIFIED, PARTIAL or UNVERIFIED. It also lists numbers with no link at all. A page it can't open is
+"couldn't check", never verified.
+
+## What it won't do
+
+- These rules make output honest; they don't make it right. A true but weak claim is still weak.
+- The claim check proves a quote is on a page, not that the page itself is correct.

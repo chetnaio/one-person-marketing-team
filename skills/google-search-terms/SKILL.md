@@ -3,7 +3,7 @@ name: google-search-terms
 description: Mines a Google Ads search terms report for wasted spend and new winners. Groups zero-conversion spend into themes, builds negative keyword lists at the right level and match type, promotes converting terms to keywords, and catches brand and competitor leakage in Broad match and Performance Max. Use when someone says search terms report, negative keywords, wasted spend on Google, irrelevant searches, or broad match is spending on junk.
 when_to_use: search terms report, negative keywords, google wasted spend, irrelevant searches, broad match junk, add negatives, search query mining, pmax search terms
 argument-hint: "[search terms export] [target CPA] [brand terms]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Google search terms
@@ -41,3 +41,21 @@ terms insights or category report. Ask for brand names and product names once.
 holds most of it) · themes table (theme · terms · cost · conversions · action) · negatives ready to paste,
 one list per level with match type syntax (`"phrase"`, `[exact]`) · new keywords to add · brand leakage
 · the converters each negative was checked against.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Find wasted spend in this search terms report."
+
+```markdown
+| Waste theme | Terms | Spend | Conv | Negative (match) |
+| free / no-pay | 63 | ₹14,200 | 0 | free (phrase), "no sign up" (phrase) |
+| jobs | 12 | ₹3,100 | 0 | jobs, salary (phrase) |
+New exact-match winners: "ai pitch deck maker" (9 conv at ₹410), "investor deck generator" (4 at ₹520)
+```
+
+## What it won't do
+
+- Google hides a share of search terms; savings are estimated on the terms you can see.
+- It never adds a negative that also blocks a converting term; overlaps are flagged for a person.

@@ -3,7 +3,7 @@ name: landing-page-audit
 description: Audits a landing page against the ad or query that sends people to it, on a phone first. Checks message match, the first screen, offer clarity, proof, friction, speed and tracking, and returns the 3 to 5 changes most likely to lift conversion, each with a test to prove it. Use when someone says audit my landing page, why isn't this page converting, CRO review, improve signup rate, or after an ads audit flags the page.
 when_to_use: landing page audit, cro, conversion rate optimization, page not converting, improve signup rate, review my landing page, above the fold, message match
 argument-hint: "[URL] [the ad or query that sends traffic] [current conversion rate, optional]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Landing page audit
@@ -36,3 +36,25 @@ Load `../marketing-ground-rules/SKILL.md` first.
 
 Screenshot, the scorecard, the ranked fix list (fix · evidence · why it should lift · test or ship),
 and rewritten first-screen copy (headline, sub, CTA) that passes the claim gate.
+
+## Quick mode
+
+"Quick look": the five-second test on the phone first screen plus message match against the ad,
+and one rewritten headline, sub and CTA. About 3 minutes.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Audit this page against the ad 'Your investor deck in 2 minutes'."
+
+```markdown
+Scorecard: message match 0/2 (headline says "The future of presentations") · CTA 1/2 (below the fold on a phone) · proof 2/2
+**Fix 1:** headline → "Your investor deck in 2 minutes". Test: 50/50, signup rate, ~9k visitors a variant (ab-test-planner).
+**Fix 2:** move "Start free" into the first screen. Traffic too low to test both: ship and watch the 2-week trend.
+```
+
+## What it won't do
+
+- Judges the page as a visitor sees it; heatmaps or recordings, if shared, beat its guesses on friction.
+- Lift estimates are directional until tested.

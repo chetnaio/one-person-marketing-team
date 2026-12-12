@@ -3,7 +3,7 @@ name: ad-testing-matrix
 description: Turns one chosen angle into a named grid of ad concepts (4 hooks × 3 formats = 12 cells by default), each with hook, visual, primary text and CTA, cell IDs that carry into file names, UTMs and the results review, and an honest budget check of how many cells the spend can actually judge. Use when planning a creative test, a new batch of ads, a launch campaign, or when someone says what ads should we make, give me ad ideas for this angle, or build a testing plan.
 when_to_use: ad testing plan, creative test, what ads should we make, ad concepts, ad matrix, hooks for ads, ad batch, launch ads, new creatives for meta, testing framework
 argument-hint: "[angle or product] [platform] [daily budget] [target CPA]"
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Ad testing matrix
@@ -73,3 +73,23 @@ first given the budget, and the "To make this true" list if any.
 Per cell: spend, results, cost per result, CTR, verdict. Read **rows** first (which hook
 type won across formats) and **columns** second. Kill a cell only after 2× target CPA with
 zero results, or 3+ days at ≥ 1.5× target. Never on under 72 hours of data.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "12-ad test matrix for the angle 'a deck in 2 minutes'."
+
+```markdown
+| Hook \ Format | Talking head | Screen demo | Static |
+| "Weekend lost to slides?" | A1 | A2 | A3 |
+| "2 minutes. 12 slides." | B1 | B2 | B3 |
+| "Investors read 3 minutes" | C1 | C2 | C3 |
+| "Your designer is on leave" | D1 | D2 | D3 |
+Budget check: ₹60k over 10 days judges 4 cells, not 12. Run the A-D hooks on talking head first.
+```
+
+## What it won't do
+
+- Honest about budget: it will cut the matrix rather than spread money too thin to read.
+- Results read on the business metric, not CTR alone.

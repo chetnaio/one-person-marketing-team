@@ -3,7 +3,7 @@ name: social-post-scorer
 description: Scores and rewrites a social post (X, LinkedIn, Threads, Instagram caption) on a 100-point rubric (hook, specificity, credibility, rhythm, pattern, platform fit) with deductions for AI tells and fake contrarian slop, and only ships at 70+. Writes in the author's own voice from their past posts. Use when someone asks to write a post, rate this post, make this tweet better, LinkedIn post, thread, caption, or is this post good.
 when_to_use: write a post, score this post, improve tweet, linkedin post, x thread, caption, rate my post, social media copy, is this post good
 argument-hint: "[platform] [draft or topic] [3-5 past posts for voice, optional]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Social post scorer
@@ -37,3 +37,20 @@ a closing question nobody would answer.
 1. Score the draft with a line of evidence per part. 2. Rewrite the weakest two parts.
 3. Re-score. Ship at 70+; otherwise say what's missing (usually a real number or story).
 4. Give 3 hook options for the same post.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Score this LinkedIn post."
+
+```markdown
+**64/100.** Hook 14/25 (the point arrives in line 3) · Specifics 18/25 · Readability 20/25 ·
+AI-slop deductions -8 ("game-changer", a list of three for rhythm).
+**Rewrite of line 1:** "We cut our deck time from 6 hours to 20 minutes. Here's the exact prompt."
+```
+
+## What it won't do
+
+- The score predicts readability and clarity, not reach. The feed decides reach.
+- Rewrites keep her facts and voice; it won't add numbers she didn't give.

@@ -3,7 +3,7 @@ name: gtm-stack-audit
 description: Maps a company's go-to-market stack end to end (forms, enrichment, CRM, routing, sequencer, analytics, ads, billing), traces one lead through it, and finds where leads leak, wait or get counted twice: slow speed to lead, unrouted forms, duplicate records, broken syncs, tools nobody uses. Ends with an owner per handoff and the three fixes worth most. Use when someone asks for a GTM stack audit, RevOps audit, why leads go cold, lead routing, speed to lead, CRM hygiene, or which tools to cut.
 when_to_use: GTM stack audit, RevOps audit, tech stack review, lead routing, speed to lead, leads going cold, CRM hygiene, duplicate leads, HubSpot audit, Salesforce audit, which tools to cut, too many tools, GTM engineering
 argument-hint: "[company] [list of tools or admin access]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # GTM stack audit
@@ -61,3 +61,25 @@ rate × deal value, labelled ESTIMATED, and pick the top three.
 counts, the tool verdicts, owners and the top three fixes.
 
 End with one line: the read (the slowest handoff and how long it takes) and one move.
+
+## Quick mode
+
+"Quick look": trace one real test lead from the form to the first human touch and report the
+time it took, every place it waited, and the one break. About 15 minutes with access.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Why do our demo requests go cold?"
+
+```markdown
+Traced test lead, submitted 10:02. Enrichment 10:03 · CRM 10:04 · routing rule failed (no region) ·
+sat unassigned until 16:40. Speed to lead: 6 h 38 min.
+Fix 1: default route when region is empty → round robin. Owner: RevOps. Check: next 20 leads touched in < 15 min.
+```
+
+## What it won't do
+
+- Needs read access or screenshots of each tool's settings; it doesn't change live routing itself.
+- One traced lead shows the path, not every edge case. Check a week of records for the rest.

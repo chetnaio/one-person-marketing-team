@@ -3,7 +3,7 @@ name: positioning-angles
 description: Finds and ranks the angles a product can sell on (the one idea an ad, page or launch argues) from the buyer's real words, competitors' claims and the product's proof, then picks one with a reason and maps each angle to the awareness stage and hook types it fits. Use when someone asks for angles, positioning, messaging, how should we pitch this, what's our hook, a launch angle, or before an ad batch or a landing page.
 when_to_use: angles, positioning, messaging, how to pitch, value proposition, launch angle, what makes us different, hook ideas, marketing angles
 argument-hint: "[product or feature] [buyer]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Positioning angles
@@ -39,3 +39,21 @@ Load `../marketing-ground-rules/SKILL.md` and read `./brand/` if it exists.
 `./brand/angles.md`: table (angle · one-line pitch · evidence quote · proof · stage · score),
 the pick, the "To make this true" list, and 3 sample headlines per top-3 angle. Hand the pick to
 `ad-testing-matrix` or `landing-page-audit`.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Find and rank the angles for our new AI video feature."
+
+```markdown
+| Angle | Buyer words it uses | Proof we have | Awareness stage | Score |
+| "Skip the editor" | "I hate editing" (14 reviews) | 90-sec demo | problem aware | 8/10 |
+| "Ads in your brand" | "off-brand AI look" | brand kit feature | solution aware | 7/10 |
+**Pick:** "Skip the editor". Most buyer language and real proof.
+```
+
+## What it won't do
+
+- Ranks on evidence in the brand files and reviews; thin evidence gets a lower score, not a guess.
+- It picks a direction; testing confirms it (ad-testing-matrix).

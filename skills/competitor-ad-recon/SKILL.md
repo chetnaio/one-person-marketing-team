@@ -3,7 +3,7 @@ name: competitor-ad-recon
 description: Pulls and reads competitors' live ads from the Meta Ad Library, Google Ads Transparency Center, LinkedIn Ad Library and TikTok Creative Center, sorts them by angle, format and how long they've run, and finds the gaps nobody is using. Use when someone says what are competitors running, spy on ads, ad library research, what ads is <brand> running, find ad ideas from competitors, or before a creative batch.
 when_to_use: competitor ads, ad library, what is competitor running, ad spy, meta ad library research, competitor creative analysis, ad inspiration, long running ads
 argument-hint: "[competitor names or domains] [country]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Competitor ad recon
@@ -53,3 +53,21 @@ angle · offer · CTA · landing URL · variants count`. Save to `./campaigns/re
 
 Never copy a competitor's ad 1:1 for publishing. Borrow the structure, never their
 claims, logos, footage or people.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "What have Gamma and Canva been running longest in the Meta Ad Library?"
+
+```markdown
+| Advertiser | Ad | Live since | Format | Angle | Why it probably works |
+| Gamma | "Make a deck while your coffee brews" | 94 days | screen demo | speed | shows the full flow in 8 s |
+| Canva | "Presentations for teams" | 61 days | carousel | collaboration | real team logos |
+Gap: nobody runs a founder/investor angle. Hook bank (12) in recon-1214.md.
+```
+
+## What it won't do
+
+- Run length hints at what works; the library shows no spend or results.
+- It learns the mechanism; it never copies a competitor's creative.

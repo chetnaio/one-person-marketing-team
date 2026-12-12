@@ -3,7 +3,7 @@ name: google-ads-campaign-build
 description: Plans a new Google Ads campaign end to end (Search first, then Performance Max or Demand Gen when there is signal): goal and conversion setup, budget that can learn, structure by intent, keyword themes and match types, negatives from day one, RSA assets, extensions, bid strategy path and a 30-day review plan. Everything is built paused for a person to launch. Use when someone says set up Google Ads, launch a search campaign, start Google ads for my product, or plan a PMax campaign.
 when_to_use: set up google ads, new google campaign, launch search campaign, google ads plan, start pmax, google ads structure, google ads for saas
 argument-hint: "[product] [goal] [daily budget] [target CPA] [country]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Google Ads campaign build
@@ -49,3 +49,22 @@ after ~30 conversions in 30 days, set near the actual CPA. Review on day 7 (sear
 `./campaigns/google/<campaign>-build.md`: conversion and budget check · campaign table · ad groups with
 keywords and match types · negatives · RSA assets per ad group · extensions · bid path · 30-day plan.
 Everything is set up **paused**.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Plan a Search campaign for our AI website builder in India at ₹3,000 a day."
+
+```markdown
+**Structure:** 1 campaign, 3 intent ad groups (AI website builder · website for small business · competitor alternatives)
+**Budget check:** ₹3,000/day at an expected ₹45 CPC ≈ 66 clicks. At 4% CVR that's ~2.6 conversions a day,
+enough for Maximise Conversions after ~2 weeks. Start on Max Clicks with a ₹60 cap for week 1.
+**RSA:** 15 headlines, 4 descriptions per group, all within limits (char_check.py passed).
+Built paused. A person turns it on.
+```
+
+## What it won't do
+
+- CPC and CVR start as estimates and get replaced by real numbers after week 1.
+- Builds paused; it never launches or raises spend without a yes.

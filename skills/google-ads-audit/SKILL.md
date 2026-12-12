@@ -3,7 +3,7 @@ name: google-ads-audit
 description: Audits a Google Ads account (Search, Performance Max, Demand Gen, Display) from an export, screenshots or a connected tool: measurement first, then search-term waste, budget vs rank, structure, bid strategy, match types, Quality Score and PMax brand leakage, returned as the 3 to 5 fixes worth the most money this week. Use when someone says audit my Google Ads, where is my Google budget going, Google Ads not converting, or before taking over a Google account.
 when_to_use: google ads audit, audit my google ads, adwords audit, google ads wasted spend, google ads not converting, pmax audit, search campaign review
 argument-hint: "[export path or 'connected'] [target CPA or ROAS]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Google Ads account audit
@@ -99,6 +99,32 @@ Write `./campaigns/audits/google-ads-audit-<YYYY-MM-DD>.md`:
 Money at stake is a range with its maths in a footnote ("$1,240 spent on 31 zero-conversion
 terms; assume 70% is cuttable → ~$870/month"). Never invent a benchmark CTR or CPA for the
 industry; compare the account to its own past.
+
+## Quick mode
+
+"Quick look" or "anything on fire": check only conversion tracking (is the primary action real and
+firing once), the search terms for the last 14 days, and budget-limited campaigns. Return the one fix
+worth the most money this week, with the number behind it.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Audit my Google Ads account, last 60 days attached."
+
+```markdown
+**The read:** 38% of spend (₹1.14L of ₹3L) went to search terms with zero conversions, mostly
+"free" and "template download" queries. Tracking is sound, so this is real waste.
+**Do this week:**
+1. Add the 41 negatives in negatives.csv (saves about ₹19k a month at current volume).
+2. Split brand out of PMax: 22% of PMax conversions were brand searches.
+3. Raise the budget on the "pitch deck maker" exact group: lost 31% impression share to budget at a ₹640 CPA.
+```
+
+## What it won't do
+
+- Needs exports or account access; it reads, and every change waits for a yes in the chat.
+- If conversion tracking is broken it stops there: optimising on bad data makes things worse.
 
 ## When the user edits your work
 

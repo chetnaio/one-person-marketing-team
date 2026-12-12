@@ -3,7 +3,7 @@ name: meta-ads-audit
 description: Audits a Meta Ads account (Facebook, Instagram, Advantage+) from an export, screenshots or a connected tool: measurement and Conversions API first, then creative diversity, fragmentation and learning phase, optimisation event, audiences, placements and signal, returned as the 3 to 5 fixes worth the most money this week. Use when someone says audit my Meta ads, Facebook ads not working, Instagram ads too expensive, or before taking over a Meta account.
 when_to_use: meta ads audit, facebook ads audit, instagram ads audit, meta ads not working, advantage plus audit, facebook ads too expensive
 argument-hint: "[export path or 'connected'] [target CPA or ROAS]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Meta Ads account audit
@@ -95,6 +95,28 @@ Write `./campaigns/audits/meta-ads-audit-<YYYY-MM-DD>.md`:
 Money at stake is a range with its maths in a footnote ("$1,240 spent on 31 zero-conversion
 terms; assume 70% is cuttable → ~$870/month"). Never invent a benchmark CTR or CPA for the
 industry; compare the account to its own past.
+
+## Quick mode
+
+"Quick look": check pixel and Conversions API event match quality and dedup, how many ad sets are
+stuck in learning, and frequency on the top 5 ads by spend. Return the one fix and its number.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Audit my Meta account from this export."
+
+```markdown
+**The read:** spend is split across 14 ad sets at ₹700/day each; 11 never left learning.
+Consolidate to 2 broad ad sets and the same budget can exit learning in about a week.
+Also: Purchase is sent by pixel and CAPI without a shared event_id, so purchases are double counted (ROAS overstated).
+```
+
+## What it won't do
+
+- Reads exports or account access; changes wait for a yes.
+- Meta's reported conversions are modelled; reconcile with the CRM before big budget calls (attribution-reconcile).
 
 ## When the user edits your work
 

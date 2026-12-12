@@ -3,7 +3,7 @@ name: ad-copy-variants
 description: Writes ad copy variants for Google Search (RSA headlines and descriptions), Meta, LinkedIn and X from a winning ad or a brief, changing one element at a time so tests isolate what works, within each platform's character limits, and checked against the claim gate. Use when someone asks for ad copy, headlines, RSA assets, primary text, more variants of a winning ad, or ad copy for a launch.
 when_to_use: ad copy, write headlines, rsa headlines, google ads copy, meta primary text, ad variations, more versions of this ad, linkedin ad copy
 argument-hint: "[platform] [winning ad or brief] [how many]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Ad copy variants
@@ -50,3 +50,22 @@ Label each with what changed: `V3 · hook: question · rest = winner`.
 
 A table: ID · what changed · hook · body · CTA · char counts (all within limits). Then 1 line
 on which 2 to test first and why. No hype words (see ground rules).
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "5 Meta primary text variants for our 'deck in 2 minutes' angle."
+
+```markdown
+| # | Changed | Primary text (≤125 shown) |
+| 1 | control | Your investor deck, drafted in 2 minutes. Edit it like a doc. |
+| 2 | hook: pain | Stop losing a weekend to slide formatting. Draft the deck in 2 minutes. |
+| 3 | proof | 2 minutes from prompt to a 12-slide investor deck. Try it free. |
+All within limits (char_check.py). One change per variant vs the control.
+```
+
+## What it won't do
+
+- Every claim must pass the claim gate; "2 minutes" needs to be true for a typical user.
+- It writes copy, not the visual. Pair with ad-testing-matrix for what to test first.

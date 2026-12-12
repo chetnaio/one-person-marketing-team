@@ -3,7 +3,7 @@ name: technical-seo-check
 description: Technical SEO and AI-access audit that starts from the pages that make money and works through five gates (reach, render, index, page quality, speed), with a quoted proof behind every finding, a 100-point gate score, a per-engine AI access grid and a short, owner-tagged fix list ordered by what it costs the business. Covers broken sign-up and pricing links, duplicate hosts and staging copies, robots.txt and firewall rules per search and AI bot, JavaScript-only content, noindex and snippet controls, canonicals, redirects, sitemaps, titles, thin pages, internal links, schema that matches the page and real-user Core Web Vitals. Use when someone says technical SEO audit, SEO audit, site health check, why isn't my site indexed, check my robots.txt, site not showing in Google or ChatGPT, is my site ready for AI search, after a migration, or before a launch.
 when_to_use: technical seo, seo audit, site audit, site health check, not indexed, robots.txt check, sitemap, crawl errors, canonical issues, page speed seo, ai crawlers blocked, cloudflare blocking bots, after migration, before launch, ai readiness
 argument-hint: "[domain] [money pages, optional] [recent changes, optional]"
-version: 0.3.0
+version: 0.4.0
 ---
 
 # Technical SEO check
@@ -176,3 +176,33 @@ End the chat reply with the read and one recommended move.
 5. A page with no row in search data is unknown, not zero. Check every URL variant first.
 6. Few words alone don't make a page thin, and missing schema is a nice-to-have, not a defect.
 7. Nothing client-facing mentions your working dates, your process or false alarms you ruled out.
+
+## Quick mode
+
+"Quick check" or "is anything blocking us": run Gates 1 to 3 on the home page and one money page
+only, plus the AI access grid rows for Google, ChatGPT and Perplexity. Answer in three lines: blocked
+or not, by what, and the one fix with its proof. About 5 minutes. Call it a snapshot; no gate score.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Technical SEO check on example.com."
+
+```markdown
+**The read:** robots.txt shuts out OAI-SearchBot and PerplexityBot (line 14), so ChatGPT search and
+Perplexity can't quote the site. Fix that before anything else.
+
+Gate score 58/100 · Reach amber · Render red (/pricing is a JS shell: 40 raw words vs 610 rendered) · Index green · Quality amber · Speed not measured
+
+Fix 1 (Dev, 5 min): allow OAI-SearchBot and PerplexityBot in /robots.txt.
+Proof it's fixed: crawl_check.py --probe shows both bots get 200 on /pricing.
+Fix 2 (Dev, 1 day): prerender /pricing and /plans (2 pages).
+Proof it's fixed: raw HTML word count within 10% of rendered.
+```
+
+## What it won't do
+
+- Without Search Console, server logs or field speed data, those checks are "couldn't check", never guessed.
+- A borrowed user agent shows what the rules allow, not what the real bot gets past a firewall.
+- It writes the fixes and the hand-off brief; it doesn't change the live site.

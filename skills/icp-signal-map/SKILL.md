@@ -3,7 +3,7 @@ name: icp-signal-map
 description: Turns "who should we sell to" into a written ICP with firmographic gates and a ranked list of public buying signals (hiring, ad spend, funding, tech changes, launches, leadership moves), each with where to read it, how fresh it must be and how many points it earns. Use when someone asks who to target, wants an ICP, asks what signals to track, wants signal-based outbound, or says our outbound list is too broad.
 when_to_use: ICP, ideal customer profile, who to target, buying signals, intent signals, signal-based outbound, trigger events, account scoring, our list is too broad, which companies are ready to buy
 argument-hint: "[product] [3-10 best customers or a CRM export]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # ICP and signal map
@@ -83,3 +83,22 @@ Write `./campaigns/outbound/icp-signal-map.md`:
 
 End with one line: the read (which signal shows up most in your wins) and one move (the first
 list to pull with `signal-lead-list`).
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Who should we sell our AI video tool to?"
+
+```markdown
+Gates: D2C or agency · 10-200 people · runs paid social now · India, UK or US
+| Signal | Points | Where | Fresh for | Seen in best customers |
+| hiring a video editor | 30 | job boards | 30 days | 7 of 12 |
+| 10+ active Meta ads | 25 | Ad Library | 14 days | 9 of 12 |
+| raised in last 90 days | 15 | funding news | 90 days | 3 of 12 |
+```
+
+## What it won't do
+
+- Built from the customers who paid; with fewer than about 10, the ladder is a hypothesis.
+- Signals rot fast. Every one has a fresh-for date, and stale ones score 0.

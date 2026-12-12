@@ -3,7 +3,7 @@ name: cpa-spike-diagnosis
 description: Explains why cost per acquisition (or ROAS) suddenly got worse in Google or Meta Ads by splitting the change into its causes (clicks got pricier, fewer clicks convert, a tracking break, one ad set or term) and saying what share each one explains. Use when someone says CPA went up, ROAS dropped, costs spiked, leads got expensive, or "what happened last week".
 when_to_use: cpa went up, cost per lead spiked, roas dropped, ads got expensive, why did performance drop, what changed in my account, conversions fell
 argument-hint: "[platform] [before period] [after period]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # CPA spike diagnosis
@@ -71,3 +71,22 @@ share(lever) = ln(after/before of lever) ÷ ln(after/before of CPA)
 Say "explains ~70%", never "caused by" when it's a correlation. If the data is too thin
 (under ~20 conversions in either period), say the change may be noise and give the
 conversions count.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "CPA went from ₹1,400 to ₹2,300 last week. Why?"
+
+```markdown
+CPA +64%. Split (shares add to 100%):
+- CVR fell 4.1% → 2.9%: 71% of the rise. Started Tuesday, same day as the new checkout page.
+- CPM up 12%: 22%. Seasonal, competitors bidding up.
+- CTR flat: 7%.
+**Move:** check the checkout page first (form error on mobile Safari?), not the ads.
+```
+
+## What it won't do
+
+- Needs daily or weekly data for both periods; a single total can't be split.
+- Shares explain the arithmetic; the cause (a page change, a tracking break) still needs checking.
