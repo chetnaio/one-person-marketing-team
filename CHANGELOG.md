@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 (2026-12-14)
+
+- GitHub account renamed to chetnaio: install commands and links point to github.com/chetnaio.
+
 ## 0.5.1 (2026-12-14)
 
 - Search facts now cover Google's AI clicks and CTR in Search Console (1 Dec) and the new `generativeAi` API scope (9 Dec), the planned shared AI-training opt-out, and December's spam and core updates. `ai-answer-monitor` and `ai-visibility-audit` pull Google's first-party AI numbers next to the panel.

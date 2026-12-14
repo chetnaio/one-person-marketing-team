@@ -6,7 +6,7 @@ from packs import COMMON, PACKS, GROWTH
 import builtins
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(os.path.dirname(SRC), "growth-repos")
-USER = "pengirlchetna"
+USER = "chetnaio"
 VERSION = "0.4.0"
 
 SHORT = {
