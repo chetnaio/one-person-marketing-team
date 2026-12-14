@@ -1,8 +1,8 @@
 """Pack definitions: which skills and scripts go in each standalone repo."""
 COMMON = ["marketing-ground-rules", "brand-context"]
 PACKS = {
-  "aeo-skills": dict(
-    title="AEO Skills", tag="Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews",
+  "get-cited-by-chatgpt": dict(
+    title="Get Cited by ChatGPT", tag="Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews",
     c1="#7C3AED", c2="#DB2777",
     skills=["ai-visibility-audit", "ai-answer-monitor", "aeo-page-optimizer", "citation-source-gaps"],
     scripts=["crawl_check.py"],
@@ -10,8 +10,8 @@ PACKS = {
              "What does ChatGPT say about our pricing? Check it against our pricing page",
              "Rewrite this blog post so AI answers can quote it",
              "Which best-of lists does Perplexity cite for AI presentation tools that leave us out?"]),
-  "seo-skills": dict(
-    title="SEO Skills", tag="Keyword plans, briefs, programmatic pages and technical checks that make a decision",
+  "outrank-anyone": dict(
+    title="Outrank Anyone", tag="Keyword plans, briefs, programmatic pages and technical checks that make a decision",
     c1="#059669", c2="#0EA5E9",
     skills=["seo-keyword-plan", "seo-content-brief", "programmatic-seo", "technical-seo-check"],
     scripts=["suggest.py", "crawl_check.py"],
@@ -19,8 +19,8 @@ PACKS = {
              "Write a content brief for 'gamma alternatives'",
              "Which programmatic SEO play fits a product whose users publish decks and sites?",
              "Run a technical SEO check on example.com"]),
-  "google-ads-skills": dict(
-    title="Google Ads Skills", tag="Audit, mine search terms, diagnose CPA and build campaigns that can learn",
+  "google-ads-autopilot": dict(
+    title="Google Ads Autopilot", tag="Audit, mine search terms, diagnose CPA and build campaigns that can learn",
     c1="#2563EB", c2="#F59E0B",
     skills=["google-ads-audit", "google-search-terms", "google-ads-campaign-build", "cpa-spike-diagnosis", "ad-copy-variants"],
     scripts=["budget_math.py", "cpa_split.py", "char_check.py"],
@@ -28,8 +28,8 @@ PACKS = {
              "Find wasted spend in this search terms report and give me negatives to paste",
              "CPA went from ₹1,400 to ₹2,300 last week. Why?",
              "Plan a Search campaign for our AI website builder in India at ₹3,000 a day"]),
-  "meta-ads-skills": dict(
-    title="Meta Ads Skills", tag="Facebook and Instagram ads where the creative does the targeting",
+  "meta-ads-autopilot": dict(
+    title="Meta Ads Autopilot", tag="Facebook and Instagram ads where the creative does the targeting",
     c1="#1D4ED8", c2="#EC4899",
     skills=["meta-ads-audit", "meta-ads-campaign-build", "ad-testing-matrix", "creative-fatigue-check", "competitor-ad-recon", "cpa-spike-diagnosis", "ad-copy-variants"],
     scripts=["budget_math.py", "cpa_split.py", "fatigue.py", "char_check.py"],
@@ -37,8 +37,8 @@ PACKS = {
              "Build a 12-ad test matrix for the angle 'a deck in 2 minutes'",
              "Which of my live ads are fatiguing, and what should replace them?",
              "What have Gamma and Canva been running longest in the Meta Ad Library?"]),
-  "cro-skills": dict(
-    title="Conversion Skills", tag="Positioning, landing pages, A/B maths and posts that earn the click",
+  "fix-my-landing-page": dict(
+    title="Fix My Landing Page", tag="Positioning, landing pages, A/B maths and posts that earn the click",
     c1="#EA580C", c2="#DC2626",
     skills=["positioning-angles", "landing-page-audit", "ab-test-planner", "social-post-scorer"],
     scripts=["ab_test.py"],
@@ -46,8 +46,8 @@ PACKS = {
              "Audit this landing page against the ad that sends traffic to it",
              "How long do I need to run a test at 2.8% conversion with 1,200 visitors a day?",
              "Score this LinkedIn post and rewrite the weakest parts"]),
-  "gtm-engineering-skills": dict(
-    title="GTM Engineering Skills", tag="Signal-based outbound, DMs, tracking, attribution and the stack that moves leads",
+  "pipeline-on-autopilot": dict(
+    title="Pipeline on Autopilot", tag="Signal-based outbound, DMs, tracking, attribution and the stack that moves leads",
     c1="#0D9488", c2="#84CC16",
     skills=["icp-signal-map", "signal-lead-list", "cold-email-sequence", "dm-outreach-system", "community-demand-mining", "tracking-plan", "attribution-reconcile", "gtm-stack-audit"],
     scripts=["signal_score.py", "inbox_math.py", "utm_lint.py"],
@@ -56,5 +56,5 @@ PACKS = {
              "Meta says 140 sales, Google says 95, Stripe says 180. Which channel actually works?",
              "Audit our GTM stack: why do demo requests wait 6 hours for a reply?"]),
 }
-GROWTH = dict(title="Growth Skills", tag="Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion",
+GROWTH = dict(title="One-Person Marketing Team", tag="Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion",
               c1="#4F46E5", c2="#06B6D4")

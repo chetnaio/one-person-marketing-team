@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/hero.svg" alt="Growth Skills: Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion" width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="One-Person Marketing Team: Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-32-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.2-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-32-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.3-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -12,13 +12,13 @@
 ## ⚡ Install in 10 seconds
 
 ```bash
-npx skills add chetnaio/growth-skills
+npx skills add chetnaio/one-person-marketing-team
 ```
 
 <table>
-<tr><td>🟣 <b>Runable</b></td><td>Say <i>"install the skills from github.com/chetnaio/growth-skills"</i> in any chat. They're saved to your account and used everywhere.</td></tr>
-<tr><td>🟠 <b>Claude Code</b></td><td><code>/plugin marketplace add chetnaio/growth-skills</code> then <code>/plugin install growth-skills</code></td></tr>
-<tr><td>⚪ <b>Cursor · Codex · Gemini CLI</b></td><td><code>npx skills add chetnaio/growth-skills</code>, or copy a folder from <code>skills/</code></td></tr>
+<tr><td>🟣 <b>Runable</b></td><td>Say <i>"install the skills from github.com/chetnaio/one-person-marketing-team"</i> in any chat. They're saved to your account and used everywhere.</td></tr>
+<tr><td>🟠 <b>Claude Code</b></td><td><code>/plugin marketplace add chetnaio/one-person-marketing-team</code> then <code>/plugin install one-person-marketing-team</code></td></tr>
+<tr><td>⚪ <b>Cursor · Codex · Gemini CLI</b></td><td><code>npx skills add chetnaio/one-person-marketing-team</code>, or copy a folder from <code>skills/</code></td></tr>
 </table>
 
 > [!TIP]
@@ -143,7 +143,7 @@ The skills work in any agent. On [Runable](https://runable.com) they go further:
 
 ## 🧩 All packs
 
-<table><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/growth-skills"><b>🧩 growth-skills</b></a><br><sub>Everything, 32 skills</sub><br><sub><b>← you are here</b></sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/aeo-skills"><b>🤖 aeo-skills</b></a><br><sub>Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/seo-skills"><b>🗺️ seo-skills</b></a><br><sub>Keyword plans, briefs, programmatic pages and technical checks that make a decision</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/google-ads-skills"><b>🔎 google-ads-skills</b></a><br><sub>Audit, mine search terms, diagnose CPA and build campaigns that can learn</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/meta-ads-skills"><b>📱 meta-ads-skills</b></a><br><sub>Facebook and Instagram ads where the creative does the targeting</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/cro-skills"><b>⚖️ cro-skills</b></a><br><sub>Positioning, landing pages, A/B maths and posts that earn the click</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/gtm-engineering-skills"><b>🧲 gtm-engineering-skills</b></a><br><sub>Signal-based outbound, DMs, tracking, attribution and the stack that moves leads</sub></td></tr></table>
+<table><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/one-person-marketing-team"><b>🧩 one-person-marketing-team</b></a><br><sub>Everything, 32 skills</sub><br><sub><b>← you are here</b></sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/get-cited-by-chatgpt"><b>🤖 get-cited-by-chatgpt</b></a><br><sub>Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/outrank-anyone"><b>🗺️ outrank-anyone</b></a><br><sub>Keyword plans, briefs, programmatic pages and technical checks that make a decision</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/google-ads-autopilot"><b>🔎 google-ads-autopilot</b></a><br><sub>Audit, mine search terms, diagnose CPA and build campaigns that can learn</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/meta-ads-autopilot"><b>📱 meta-ads-autopilot</b></a><br><sub>Facebook and Instagram ads where the creative does the targeting</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/fix-my-landing-page"><b>⚖️ fix-my-landing-page</b></a><br><sub>Positioning, landing pages, A/B maths and posts that earn the click</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/pipeline-on-autopilot"><b>🧲 pipeline-on-autopilot</b></a><br><sub>Signal-based outbound, DMs, tracking, attribution and the stack that moves leads</sub></td></tr></table>
 
 ## 🔄 Updating
 

@@ -57,9 +57,9 @@ SCRIPTS = {
 }
 GROUPS = [
  ("Foundation", ["marketing-ground-rules", "brand-context", "positioning-angles"]),
- ("GTM engineering", PACKS["gtm-engineering-skills"]["skills"]),
- ("AEO · AI search", PACKS["aeo-skills"]["skills"]),
- ("SEO", PACKS["seo-skills"]["skills"]),
+ ("GTM engineering", PACKS["pipeline-on-autopilot"]["skills"]),
+ ("AEO · AI search", PACKS["get-cited-by-chatgpt"]["skills"]),
+ ("SEO", PACKS["outrank-anyone"]["skills"]),
  ("Google Ads", ["google-ads-audit", "google-search-terms", "google-ads-campaign-build"]),
  ("Meta Ads", ["meta-ads-audit", "meta-ads-campaign-build", "ad-testing-matrix", "creative-fatigue-check", "competitor-ad-recon"]),
  ("Both ad platforms", ["cpa-spike-diagnosis", "ad-copy-variants"]),
@@ -72,9 +72,9 @@ R.__dict__.update(SHORT=SHORT, GROUPS=GROUPS, SCRIPTS=SCRIPTS, PACKS=PACKS, USER
 art, readme = R.art, R.readme
 
 def packs_line(current):
-    allp = [("growth-skills", "everything")] + [(k, v["title"].replace(" Skills", "")) for k, v in PACKS.items()]
+    allp = [("one-person-marketing-team", "everything")] + [(k, v["title"].replace(" Skills", "")) for k, v in PACKS.items()]
     links = " · ".join(f"[{k}](https://github.com/{USER}/{k})" + ("" if k != current else " (this one)") for k, _ in allp)
-    return f"## More packs\n\n{links}\n\nA skill's \"What's next\" can point to a skill in another pack. Install `growth-skills` to get all of them."
+    return f"## More packs\n\n{links}\n\nA skill's \"What's next\" can point to a skill in another pack. Install `one-person-marketing-team` to get all of them."
 
 def build(repo, title, tag, c1, c2, skills, scripts, prompts):
     d = os.path.join(OUT, repo)
@@ -85,7 +85,7 @@ def build(repo, title, tag, c1, c2, skills, scripts, prompts):
     for s in skills: shutil.copytree(os.path.join(SRC, "skills", s), os.path.join(d, "skills", s))
     os.makedirs(os.path.join(d, "scripts"), exist_ok=True)
     for s in scripts: shutil.copy(os.path.join(SRC, "scripts", s), os.path.join(d, "scripts", s))
-    if repo == "growth-skills": shutil.copytree(os.path.join(SRC, "tools"), os.path.join(d, "tools"), ignore=shutil.ignore_patterns("__pycache__"))
+    if repo == "one-person-marketing-team": shutil.copytree(os.path.join(SRC, "tools"), os.path.join(d, "tools"), ignore=shutil.ignore_patterns("__pycache__"))
     art(d, skills, title, tag, c1, c2, repo, scripts)
     open(os.path.join(d, "README.md"), "w").write(readme(repo, title, tag, skills, scripts, prompts, packs_line(repo)))
     for f in ["LICENSE", ".gitignore", "CONTRIBUTING.md"]: shutil.copy(os.path.join(SRC, f), os.path.join(d, f))
@@ -105,5 +105,5 @@ if __name__ == "__main__":
         build(repo, p["title"], p["tag"], p["c1"], p["c2"], COMMON + p["skills"], p["scripts"], p["prompts"])
     all_sk = sorted(os.listdir(os.path.join(SRC, "skills")))
     prompts = [PACKS[k]["prompts"][0] for k in PACKS]
-    build("growth-skills", GROWTH["title"], GROWTH["tag"], GROWTH["c1"], GROWTH["c2"], all_sk, sorted(SCRIPTS), prompts)
+    build("one-person-marketing-team", GROWTH["title"], GROWTH["tag"], GROWTH["c1"], GROWTH["c2"], all_sk, sorted(SCRIPTS), prompts)
     print("built", OUT)

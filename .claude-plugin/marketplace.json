@@ -1,15 +1,15 @@
 {
-  "name": "growth-skills",
+  "name": "one-person-marketing-team",
   "owner": {
     "name": "Chetna Sharma"
   },
-  "description": "Growth Skills by Chetna Sharma: Every skill in one pack: AEO, SEO, Google Ads, Meta Ads and conversion.",
+  "description": "One-Person Marketing Team by Chetna Sharma: Every skill in one pack: AEO, SEO, Google Ads, Meta Ads and conversion.",
   "plugins": [
     {
-      "name": "growth-skills",
+      "name": "one-person-marketing-team",
       "source": "./",
-      "description": "Growth Skills by Chetna Sharma: Every skill in one pack: AEO, SEO, Google Ads, Meta Ads and conversion.",
-      "version": "0.5.2",
+      "description": "One-Person Marketing Team by Chetna Sharma: Every skill in one pack: AEO, SEO, Google Ads, Meta Ads and conversion.",
+      "version": "0.5.3",
       "keywords": [
         "marketing",
         "agent-skills",

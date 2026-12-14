@@ -172,8 +172,8 @@ def art_growth(c1, c2, packs):
     return s
 
 def hero(kind, kicker, title, tag, stats, c1, c2, packs=None, install=''):
-    fn = {"aeo-skills": art_aeo, "seo-skills": art_seo, "google-ads-skills": art_google, "meta-ads-skills": art_meta, "cro-skills": art_cro, "gtm-engineering-skills": art_gtm}
-    art = art_growth(c1, c2, packs) if kind == "growth-skills" else fn[kind](c1, c2)
+    fn = {"get-cited-by-chatgpt": art_aeo, "outrank-anyone": art_seo, "google-ads-autopilot": art_google, "meta-ads-autopilot": art_meta, "fix-my-landing-page": art_cro, "pipeline-on-autopilot": art_gtm}
+    art = art_growth(c1, c2, packs) if kind == "one-person-marketing-team" else fn[kind](c1, c2)
     return _shell(1280, 520, c1, c2, _left(kicker, title, tag, stats, install) + art)
 
 def section(label, sub, c1, c2):

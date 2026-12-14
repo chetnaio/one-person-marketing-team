@@ -3,7 +3,7 @@ import os, re, html
 import design
 from meta import ICON, TRIG, SAMPLE
 
-PACK_ICON = {"aeo-skills": "🤖", "seo-skills": "🗺️", "google-ads-skills": "🔎", "meta-ads-skills": "📱", "cro-skills": "⚖️", "gtm-engineering-skills": "🧲"}
+PACK_ICON = {"get-cited-by-chatgpt": "🤖", "outrank-anyone": "🗺️", "google-ads-autopilot": "🔎", "meta-ads-autopilot": "📱", "fix-my-landing-page": "⚖️", "pipeline-on-autopilot": "🧲"}
 PACK_SUB = {"Foundation": "Read first. Every other skill builds on these", "GTM engineering": "Signals, outbound, DMs, tracking and the stack", "AEO · AI search": "Get named and cited in AI answers",
             "SEO": "Rank in Google and get quoted by AI", "Google Ads": "Search, PMax and the money in search terms",
             "Meta Ads": "Facebook and Instagram, creative-led", "Both ad platforms": "Diagnose and write for Google and Meta",
@@ -16,7 +16,7 @@ def slug(t): return re.sub(r"[^a-z]+", "-", t.lower()).strip("-")
 def art(d, skills, title, tag, c1, c2, repo, scripts):
     a = os.path.join(d, "assets"); os.makedirs(os.path.join(a, "cards"), exist_ok=True)
     packs = [(PACKS[k]["title"].replace(" Skills", ""), len(PACKS[k]["skills"]), PACKS[k]["c1"], PACKS[k]["c2"], PACK_ICON[k]) for k in PACKS]
-    if repo == "growth-skills": stats = [(str(len(skills)), "skills"), (str(len(PACKS)), "packs"), (str(len(scripts)), "scripts")]
+    if repo == "one-person-marketing-team": stats = [(str(len(skills)), "skills"), (str(len(PACKS)), "packs"), (str(len(scripts)), "scripts")]
     else: stats = [(str(len(skills)), "skills"), (str(len(scripts)), "scripts"), ("MIT", "license")]
     w = lambda p, t: open(os.path.join(a, p), "w").write(t)
     w("hero.svg", design.hero(repo, "AGENT SKILLS · BY CHETNA SHARMA", title, tag, stats, c1, c2, packs, f"npx skills add {USER}/{repo}"))
@@ -24,7 +24,7 @@ def art(d, skills, title, tag, c1, c2, repo, scripts):
         w(f"cards/{s}.svg", design.card(s, ICON[s], SHORT[s].replace("`", ""), c1, c2, i, TRIG[s]))
     w("runable.svg", design.runable_card(["Auto"] + RUNABLE_MODELS.replace(" and ", ", ").split(", "), c1, c2))
     for name, sub in HEADS: w(f"h-{slug(name)}.svg", design.section(name, sub, c1, c2))
-    if repo == "growth-skills":
+    if repo == "one-person-marketing-team":
         for g, _ in GROUPS: w(f"h-{slug(g)}.svg", design.section(g, PACK_SUB[g], c1, c2))
 
 def cards(names):
@@ -36,7 +36,7 @@ def cards(names):
     return "\n".join(rows)
 
 def packs_grid(current):
-    allp = [("growth-skills", "🧩", f"Everything, {len(os.listdir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'skills')))} skills")] + [(k, PACK_ICON[k], PACKS[k]["tag"]) for k in PACKS]
+    allp = [("one-person-marketing-team", "🧩", f"Everything, {len(os.listdir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'skills')))} skills")] + [(k, PACK_ICON[k], PACKS[k]["tag"]) for k in PACKS]
     cells = "".join(
         f'<td align="center" width="33%"><a href="https://github.com/{USER}/{k}"><b>{ic} {k}</b></a><br><sub>{html.escape(t)}</sub>{"<br><sub><b>← you are here</b></sub>" if k == current else ""}</td>'
         + ("</tr><tr>" if i % 3 == 2 and i < len(allp) - 1 else "") for i, (k, ic, t) in enumerate(allp))
@@ -46,15 +46,15 @@ def readme(repo, title, tag, skills, scripts, prompts, _packs_line=None):
     b = lambda l, m, c="0B0B14": f'<img src="https://img.shields.io/badge/{l}-{m}-{c}?style=for-the-badge&labelColor=1a1a2e">'
     badges = " ".join([b("skills", len(skills)), b("version", VERSION), b("license", "MIT"),
                        f'<a href="https://runable.com">{b("best_on", "Runable", "6D28D9")}</a>'])
-    if repo == "growth-skills":
+    if repo == "one-person-marketing-team":
         body = "\n\n".join(f'<img src="assets/h-{slug(g)}.svg" width="100%" alt="{g}">\n\n' + cards([s for s in names if s in skills]) for g, names in GROUPS)
     else:
         body = cards(skills)
     scr = "\n".join(f"| `scripts/{s}` | {SCRIPTS[s]} |" for s in scripts)
     pr = "\n".join(f"| {i} | *{p}* |" for i, p in enumerate(prompts, 1))
     install = f"npx skills add {USER}/{repo}"
-    upd = ("All packs are built from this repo: edit `skills/`, then run `python3 tools/build.py`. " if repo == "growth-skills"
-           else f"This pack is built from [growth-skills](https://github.com/{USER}/growth-skills), so changes land there first. ")
+    upd = ("All packs are built from this repo: edit `skills/`, then run `python3 tools/build.py`. " if repo == "one-person-marketing-team"
+           else f"This pack is built from [one-person-marketing-team](https://github.com/{USER}/one-person-marketing-team), so changes land there first. ")
     return f'''<p align="center"><img src="assets/hero.svg" alt="{title}: {tag}" width="100%"></p>
 
 <p align="center">{badges}</p>

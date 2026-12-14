@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 (2026-12-14)
+
+- Renamed from growth-skills to one-person-marketing-team. Old links and install commands redirect.
+
 ## 0.5.2 (2026-12-14)
 
 - GitHub account renamed to chetnaio: install commands and links point to github.com/chetnaio.
@@ -16,7 +20,7 @@
 
 ## 0.4.0 (2026-12-12)
 
-New pack: **gtm-engineering-skills**, 8 skills and 3 scripts from the signal-based outbound, DM and tracking systems I built as a solo growth hire.
+New pack: **pipeline-on-autopilot**, 8 skills and 3 scripts from the signal-based outbound, DM and tracking systems I built as a solo growth hire.
 
 - `icp-signal-map`: ICP as pass/fail gates plus a ladder of dated public buying signals, points weighted by closed-won deals.
 - `signal-lead-list`: accounts pulled from signals first, then gates, de-dupe, a verified-email waterfall, scores and tiers.
@@ -42,4 +46,4 @@ New pack: **gtm-engineering-skills**, 8 skills and 3 scripts from the signal-bas
 
 ## 0.2.0 (2026-11-21)
 
-First release of Growth Skills: 24 skills, 7 scripts.
+First release of One-Person Marketing Team: 24 skills, 7 scripts.
