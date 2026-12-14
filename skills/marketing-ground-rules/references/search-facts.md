@@ -49,6 +49,19 @@ checked: 2026-09-02 (compiled from Google I/O, Similarweb, Ahrefs, Seer, Princet
 - **Anthropic runs three bots**: ClaudeBot (training), Claude-SearchBot (search index), Claude-User
   (live fetch). Only the last two decide Claude citations.
   https://support.claude.com/en/articles/8896518
+- **Search Console's generative AI performance report** (AI Overviews + AI Mode) shows clicks and CTR
+  as well as impressions since 1 Dec 2026, by page, country, device and date. No queries, no position.
+  A new "Generative AI features" card in Search Console Insights groups queries and shows impression share
+  in 20% bands (groups over 100 impressions; rolling out to some properties first).
+  https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+- **Same data in the Search Analytics API** since 9 Dec 2026: add `"scope": "generativeAi"` to a query.
+  History goes back to 18 May 2026. https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
+- **Shared AI-training opt-out in robots.txt** (IETF AIPREF token) is planned, not live: Google aims to support
+  it in 2027. Heads-up: once live, opting out of training with it while not naming Google-Extended will count
+  as disallowing Google-Extended, which also drops Gemini app grounding.
+  https://developers.google.com/search/blog/2026/10/ai-training-control
+- **December 2026 updates:** spam update ran 8 to 9 Dec; a core update was pre-announced 24 Nov. Read any
+  traffic drop in that window against https://status.search.google.com before blaming the site.
 - **Google-Extended** controls Gemini app grounding and training, not AI Overviews or rankings.
 - Most AI fetchers don't run JavaScript; Googlebot and Applebot do. Content only in JS is invisible to
   ChatGPT, Claude and Perplexity fetches.

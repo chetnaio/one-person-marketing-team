@@ -3,7 +3,7 @@ name: ai-visibility-audit
 description: Audits how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer a brand's buyer questions. Builds a frozen 10 to 15 question set, captures answers, scores the brand and 2 to 3 competitors as CITED, MENTIONED, ABSENT or NOT OBSERVED, finds wrong facts, diagnoses why the winners win, and returns a ranked fix plan. Use when someone says AEO, GEO, AI visibility, are we showing up in ChatGPT, LLM SEO, share of model, or why does ChatGPT recommend our competitor.
 when_to_use: aeo audit, geo audit, ai visibility, show up in chatgpt, llm seo, share of model, ai search audit, perplexity mentions, ai overviews citations, chatgpt recommends competitor
 argument-hint: "[brand] [domain] [category] [2-3 competitors]"
-version: 0.4.0
+version: 0.4.1
 ---
 
 # AI visibility audit
@@ -23,6 +23,9 @@ Load `../marketing-ground-rules/SKILL.md` and `../marketing-ground-rules/referen
   apart from whether they *do* (Phases 1–4). Never blend the two into one number.
 - **Every claim carries its receipt**: which engine, on what date, from where.
 - **No capture, no conclusion**: an engine that errored or refused tells you nothing about the brand.
+- **Google reports its own AI numbers**: with Search Console access, the generative AI performance report
+  (or the API with `"scope": "generativeAi"`) gives real clicks, impressions and CTR from AI Overviews and
+  AI Mode by page. Use it as the Google row's ground truth; it has no queries, so the panel still matters.
 
 ## Phase 0. Readiness: can each engine reach and quote the site
 
