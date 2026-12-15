@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" alt="One-Person Marketing Team: Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-32-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.3-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-33-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.6.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Every skill in one pack: GTM engineering, AEO, SEO, Google Ads, Meta Ads and conversion.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -50,6 +50,7 @@ npx skills add chetnaio/one-person-marketing-team
 
 <p align="center"><a href="skills/seo-keyword-plan/SKILL.md"><img src="assets/cards/seo-keyword-plan.svg" width="49%" alt="seo-keyword-plan: Topic families for Google and AI questions, free demand checks, one family to commit to"></a> <a href="skills/seo-content-brief/SKILL.md"><img src="assets/cards/seo-content-brief.svg" width="49%" alt="seo-content-brief: A brief or draft that matches what ranks, beats it on substance and is easy for AI to quote"></a></p>
 <p align="center"><a href="skills/programmatic-seo/SKILL.md"><img src="assets/cards/programmatic-seo.svg" width="49%" alt="programmatic-seo: Pages at scale from data you already own: 7 patterns, a fit check and a rollout with kill rules"></a> <a href="skills/technical-seo-check/SKILL.md"><img src="assets/cards/technical-seo-check.svg" width="49%" alt="technical-seo-check: Money pages first, five gates, an AI access grid and a tiered fix list with proof"></a></p>
+<p align="center"><a href="skills/local-seo-grid/SKILL.md"><img src="assets/cards/local-seo-grid.svg" width="49%" alt="local-seo-grid: Where you rank on Google Maps across a grid around the shop, who beats you at each point, and the 5 fixes"></a></p>
 
 <img src="assets/h-google-ads.svg" width="100%" alt="Google Ads">
 
@@ -72,7 +73,7 @@ npx skills add chetnaio/one-person-marketing-team
 <p align="center"><a href="skills/social-post-scorer/SKILL.md"><img src="assets/cards/social-post-scorer.svg" width="49%" alt="social-post-scorer: A 100-point score and rewrite for X, LinkedIn and Threads, with AI-slop deductions"></a></p>
 
 <details>
-<summary><b>🧮 11 scripts do the maths</b>, plain Python with nothing to install</summary>
+<summary><b>🧮 12 scripts do the maths</b>, plain Python with nothing to install</summary>
 
 <br>
 
@@ -84,6 +85,7 @@ npx skills add chetnaio/one-person-marketing-team
 | `scripts/cpa_split.py` | CPA change split into CPM, CTR and CVR |
 | `scripts/crawl_check.py` | robots.txt for AI bots, sitemap, titles, canonicals, raw-HTML words, schema |
 | `scripts/fatigue.py` | Flags fatiguing ads from a daily CSV export |
+| `scripts/geo_grid.py` | Google Maps rank grid around a business, by API key or by hand |
 | `scripts/inbox_math.py` | Domains, inboxes and warm-up ramp for a cold email volume |
 | `scripts/signal_score.py` | Scores and tiers a lead CSV from dated buying signals, with decay |
 | `scripts/suggest.py` | Free Google autocomplete demand check |
@@ -143,7 +145,7 @@ The skills work in any agent. On [Runable](https://runable.com) they go further:
 
 ## 🧩 All packs
 
-<table><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/one-person-marketing-team"><b>🧩 one-person-marketing-team</b></a><br><sub>Everything, 32 skills</sub><br><sub><b>← you are here</b></sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/get-cited-by-chatgpt"><b>🤖 get-cited-by-chatgpt</b></a><br><sub>Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/outrank-anyone"><b>🗺️ outrank-anyone</b></a><br><sub>Keyword plans, briefs, programmatic pages and technical checks that make a decision</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/google-ads-autopilot"><b>🔎 google-ads-autopilot</b></a><br><sub>Audit, mine search terms, diagnose CPA and build campaigns that can learn</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/meta-ads-autopilot"><b>📱 meta-ads-autopilot</b></a><br><sub>Facebook and Instagram ads where the creative does the targeting</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/fix-my-landing-page"><b>⚖️ fix-my-landing-page</b></a><br><sub>Positioning, landing pages, A/B maths and posts that earn the click</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/pipeline-on-autopilot"><b>🧲 pipeline-on-autopilot</b></a><br><sub>Signal-based outbound, DMs, tracking, attribution and the stack that moves leads</sub></td></tr></table>
+<table><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/one-person-marketing-team"><b>🧩 one-person-marketing-team</b></a><br><sub>Everything, 33 skills</sub><br><sub><b>← you are here</b></sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/get-cited-by-chatgpt"><b>🤖 get-cited-by-chatgpt</b></a><br><sub>Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/outrank-anyone"><b>🗺️ outrank-anyone</b></a><br><sub>Keyword plans, briefs, programmatic pages and technical checks that make a decision</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/google-ads-autopilot"><b>🔎 google-ads-autopilot</b></a><br><sub>Audit, mine search terms, diagnose CPA and build campaigns that can learn</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/meta-ads-autopilot"><b>📱 meta-ads-autopilot</b></a><br><sub>Facebook and Instagram ads where the creative does the targeting</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/fix-my-landing-page"><b>⚖️ fix-my-landing-page</b></a><br><sub>Positioning, landing pages, A/B maths and posts that earn the click</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/pipeline-on-autopilot"><b>🧲 pipeline-on-autopilot</b></a><br><sub>Signal-based outbound, DMs, tracking, attribution and the stack that moves leads</sub></td></tr></table>
 
 ## 🔄 Updating
 

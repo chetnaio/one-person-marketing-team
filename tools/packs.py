@@ -13,8 +13,8 @@ PACKS = {
   "outrank-anyone": dict(
     title="Outrank Anyone", tag="Keyword plans, briefs, programmatic pages and technical checks that make a decision",
     c1="#059669", c2="#0EA5E9",
-    skills=["seo-keyword-plan", "seo-content-brief", "programmatic-seo", "technical-seo-check"],
-    scripts=["suggest.py", "crawl_check.py"],
+    skills=["seo-keyword-plan", "seo-content-brief", "programmatic-seo", "technical-seo-check", "local-seo-grid"],
+    scripts=["suggest.py", "crawl_check.py", "geo_grid.py"],
     prompts=["Build a keyword plan for an AI slide maker aimed at founders",
              "Write a content brief for 'gamma alternatives'",
              "Which programmatic SEO play fits a product whose users publish decks and sites?",

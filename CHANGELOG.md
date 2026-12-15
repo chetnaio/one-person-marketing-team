@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 (2026-12-15)
+
+- New skill `local-seo-grid` (Google Maps rank grid, competitor gaps, 5 fixes) and `scripts/geo_grid.py`.
+
 ## 0.5.3 (2026-12-14)
 
 - Renamed from growth-skills to one-person-marketing-team. Old links and install commands redirect.
