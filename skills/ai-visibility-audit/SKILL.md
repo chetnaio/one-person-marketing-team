@@ -3,7 +3,7 @@ name: ai-visibility-audit
 description: Audits how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer a brand's buyer questions. Builds a frozen 10 to 15 question set, captures answers, scores the brand and 2 to 3 competitors as CITED, MENTIONED, ABSENT or NOT OBSERVED, finds wrong facts, diagnoses why the winners win, and returns a ranked fix plan. Use when someone says AEO, GEO, AI visibility, are we showing up in ChatGPT, LLM SEO, share of model, or why does ChatGPT recommend our competitor.
 when_to_use: aeo audit, geo audit, ai visibility, show up in chatgpt, llm seo, share of model, ai search audit, perplexity mentions, ai overviews citations, chatgpt recommends competitor
 argument-hint: "[brand] [domain] [category] [2-3 competitors]"
-version: 0.4.1
+version: 0.5.0
 ---
 
 # AI visibility audit
@@ -26,6 +26,9 @@ Load `../marketing-ground-rules/SKILL.md` and `../marketing-ground-rules/referen
 - **Google reports its own AI numbers**: with Search Console access, the generative AI performance report
   (or the API with `"scope": "generativeAi"`) gives real clicks, impressions and CTR from AI Overviews and
   AI Mode by page. Use it as the Google row's ground truth; it has no queries, so the panel still matters.
+- **ChatGPT reports its own too**: a business claimed in [Business Hub](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)
+  sees mentions, website clicks and discovery topics. Check whether the brand is claimed and whether its
+  details match the site. Unclaimed or wrong is a fix-plan item (claiming doesn't buy visibility; it fixes facts).
 
 ## Phase 0. Readiness: can each engine reach and quote the site
 

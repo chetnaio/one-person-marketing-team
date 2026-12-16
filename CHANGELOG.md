@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1 (2026-12-16)
+
+- `ai-answer-monitor` and `ai-visibility-audit` pull ChatGPT Business Hub mentions and clicks; `meta-ads-audit` checks Meta Automatic events before the 7 Jan 2027 switch.
+
 ## 0.6.0 (2026-12-15)
 
 - New skill `local-seo-grid` (Google Maps rank grid, competitor gaps, 5 fixes) and `scripts/geo_grid.py`.

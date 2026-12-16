@@ -3,7 +3,7 @@ name: ai-answer-monitor
 description: Re-runs a frozen panel of buyer questions in ChatGPT, Perplexity, Gemini and AI Overviews on a schedule (weekly or monthly), diffs answers against the last run, and flags new wrong facts, lost or won mentions, and new competitors, then drafts the correction (publisher email, FAQ entry, changelog or docs line). Use when someone asks to monitor AI answers, track brand mentions in ChatGPT, weekly AEO report, or "what is ChatGPT saying about us now".
 when_to_use: monitor ai answers, track chatgpt mentions, weekly aeo report, brand answer monitoring, ai mentions tracking, llm brand monitoring, what does chatgpt say about us
 argument-hint: "[path to frozen question set] [engines]"
-version: 0.2.1
+version: 0.3.0
 ---
 
 # AI answer monitor
@@ -39,12 +39,16 @@ question, with its source page.
    or the Search Analytics API with `"scope": "generativeAi"`. Log clicks, impressions and CTR from
    AI Overviews and AI Mode for the money pages, plus the query-group impression share if the card shows.
    Label it first-party, keep it next to the panel scores, never blended into them.
+8. Pull ChatGPT's own numbers when the business is claimed in [Business Hub](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt):
+   mentions, website clicks and discovery topics over 7 or 28 days. A mention means ChatGPT referenced
+   the website (or showed the location, for a local business), not just the brand name. No prompts, so the
+   panel still matters. Same rule: first-party, logged beside the panel, never blended in.
 
 ## Output
 
 `./campaigns/ai-search/monitor-<date>.md`: one-line read ("Lost Perplexity on 2 comparison questions;
 ChatGPT still says no API, traced to a 2024 G2 post"), the changes table, wrong facts with drafted fixes,
-and the trend (named in N of M observed answers, run over run, next to Google's AI clicks and CTR when pulled). Remember citations churn heavily week to
+and the trend (named in N of M observed answers, run over run, next to Google's AI clicks and CTR and ChatGPT's mentions and clicks when pulled). Remember citations churn heavily week to
 week: call something a trend only after it holds for 2+ runs.
 
 ## Scheduling

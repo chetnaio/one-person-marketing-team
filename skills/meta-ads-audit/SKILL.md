@@ -3,7 +3,7 @@ name: meta-ads-audit
 description: Audits a Meta Ads account (Facebook, Instagram, Advantage+) from an export, screenshots or a connected tool: measurement and Conversions API first, then creative diversity, fragmentation and learning phase, optimisation event, audiences, placements and signal, returned as the 3 to 5 fixes worth the most money this week. Use when someone says audit my Meta ads, Facebook ads not working, Instagram ads too expensive, or before taking over a Meta account.
 when_to_use: meta ads audit, facebook ads audit, instagram ads audit, meta ads not working, advantage plus audit, facebook ads too expensive
 argument-hint: "[export path or 'connected'] [target CPA or ROAS]"
-version: 0.2.0
+version: 0.2.1
 ---
 
 # Meta Ads account audit
@@ -35,6 +35,11 @@ A broken signal makes every other finding wrong. Check, in this order:
   sessions" or add-to-cart counted as primary on a lead or sales account are the most
   common reason "CPA looks great but sales are flat".
 - **Double counting.** Pixel plus Conversions API without deduplication (the same `event_id` on both).
+- **Automatic events.** Is [Automatic events](https://www.facebook.com/business/help/555177831677798) on? Meta's AI
+  then adds standard events from what the pixel already sends, and pixels that had "Track events automatically
+  without code" are being moved over (notices say 7 Jan 2027). If clean Purchase and Lead events already go
+  through pixel and CAPI, opt out or review every auto event so a second Purchase or Lead doesn't creep into
+  optimisation.
 - **Attribution setting.** Note the window (7-day click, 1-day view) before comparing with any other tool.
 - **Platform vs backend.** Compare platform conversions to real orders or leads for the
   same 30 days. A gap above ~30% is a finding by itself.
