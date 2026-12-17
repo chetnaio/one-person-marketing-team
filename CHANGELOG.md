@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.2 (2026-12-17)
+
+- `ai-answer-monitor` reads GA4's Generative AI pages report; `google-ads-audit` checks Demand Gen spend by channel.
+
 ## 0.6.1 (2026-12-16)
 
 - `ai-answer-monitor` and `ai-visibility-audit` pull ChatGPT Business Hub mentions and clicks; `meta-ads-audit` checks Meta Automatic events before the 7 Jan 2027 switch.

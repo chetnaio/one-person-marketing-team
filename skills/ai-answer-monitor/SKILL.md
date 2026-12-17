@@ -3,7 +3,7 @@ name: ai-answer-monitor
 description: Re-runs a frozen panel of buyer questions in ChatGPT, Perplexity, Gemini and AI Overviews on a schedule (weekly or monthly), diffs answers against the last run, and flags new wrong facts, lost or won mentions, and new competitors, then drafts the correction (publisher email, FAQ entry, changelog or docs line). Use when someone asks to monitor AI answers, track brand mentions in ChatGPT, weekly AEO report, or "what is ChatGPT saying about us now".
 when_to_use: monitor ai answers, track chatgpt mentions, weekly aeo report, brand answer monitoring, ai mentions tracking, llm brand monitoring, what does chatgpt say about us
 argument-hint: "[path to frozen question set] [engines]"
-version: 0.3.0
+version: 0.3.1
 ---
 
 # AI answer monitor
@@ -36,7 +36,9 @@ question, with its source page.
 6. Draft the fix (never send it): a correction email to the publisher, a docs/FAQ entry that states
    the truth in one liftable sentence, a changelog line with a date.
 7. Pull Google's own numbers when you have Search Console access: the generative AI performance report,
-   or the Search Analytics API with `"scope": "generativeAi"`. Log clicks, impressions and CTR from
+   or the Search Analytics API with `"scope": "generativeAi"`. No Search Console login but GA4 is linked to it?
+   The [Generative AI pages report](https://support.google.com/analytics/answer/9164320) in GA4 shows the same
+   numbers by page, and splits them by country and device. Log clicks, impressions and CTR from
    AI Overviews and AI Mode for the money pages, plus the query-group impression share if the card shows.
    Label it first-party, keep it next to the panel scores, never blended into them.
 8. Pull ChatGPT's own numbers when the business is claimed in [Business Hub](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt):
