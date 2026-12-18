@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.4 (2026-12-18)
+
+- `technical-seo-check` flags robots.txt rules that block ad review bots (OAI-AdsBot, AdsBot-Google).
+
 ## 0.6.3 (2026-12-18)
 
 - `google-ads-audit` checks where AI Max or PMax rewrote ads or swapped landing pages, using the Search insights report.
