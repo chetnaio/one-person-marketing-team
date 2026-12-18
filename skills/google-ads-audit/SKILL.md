@@ -3,7 +3,7 @@ name: google-ads-audit
 description: Audits a Google Ads account (Search, Performance Max, Demand Gen, Display) from an export, screenshots or a connected tool: measurement first, then search-term waste, budget vs rank, structure, bid strategy, match types, Quality Score and PMax brand leakage, returned as the 3 to 5 fixes worth the most money this week. Use when someone says audit my Google Ads, where is my Google budget going, Google Ads not converting, or before taking over a Google account.
 when_to_use: google ads audit, audit my google ads, adwords audit, google ads wasted spend, google ads not converting, pmax audit, search campaign review
 argument-hint: "[export path or 'connected'] [target CPA or ROAS]"
-version: 0.2.1
+version: 0.2.2
 ---
 
 # Google Ads account audit
@@ -65,6 +65,10 @@ A broken signal makes every other finding wrong. Check, in this order:
 8. **Demand Gen channels.** Segment by network (YouTube, Discover, Gmail, Display, Maps). A channel
    eating spend with no conversions gets cut in the ad group's [channel controls](https://support.google.com/google-ads/answer/15973205)
    or set to Low in [channel prioritization](https://support.google.com/google-ads/answer/18385152). Display left on by default is the usual leak.
+9. **Where Google's AI rewrote you.** On AI Max or PMax, open [Search insights](https://support.google.com/google-ads/answer/18986070),
+   tab "How searches matched ads": search, ad text and landing page side by side. Flag spend where Google
+   customised the headline or picked a different URL and nothing converted. Exclude that URL, or turn off
+   final URL expansion or text customisation for that campaign.
 
 ### Landing page and budget
 

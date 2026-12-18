@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.3 (2026-12-18)
+
+- `google-ads-audit` checks where AI Max or PMax rewrote ads or swapped landing pages, using the Search insights report.
+
 ## 0.6.2 (2026-12-17)
 
 - `ai-answer-monitor` reads GA4's Generative AI pages report; `google-ads-audit` checks Demand Gen spend by channel.
