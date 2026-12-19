@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.5 (2026-12-19)
+
+- `technical-seo-check` compares Search Console data before and after a core update, not during the rollout.
+
 ## 0.6.4 (2026-12-18)
 
 - `technical-seo-check` flags robots.txt rules that block ad review bots (OAI-AdsBot, AdsBot-Google).

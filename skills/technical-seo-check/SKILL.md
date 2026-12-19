@@ -3,7 +3,7 @@ name: technical-seo-check
 description: Technical SEO and AI-access audit that starts from the pages that make money and works through five gates (reach, render, index, page quality, speed), with a quoted proof behind every finding, a 100-point gate score, a per-engine AI access grid and a short, owner-tagged fix list ordered by what it costs the business. Covers broken sign-up and pricing links, duplicate hosts and staging copies, robots.txt and firewall rules per search and AI bot, JavaScript-only content, noindex and snippet controls, canonicals, redirects, sitemaps, titles, thin pages, internal links, schema that matches the page and real-user Core Web Vitals. Use when someone says technical SEO audit, SEO audit, site health check, why isn't my site indexed, check my robots.txt, site not showing in Google or ChatGPT, is my site ready for AI search, after a migration, or before a launch.
 when_to_use: technical seo, seo audit, site audit, site health check, not indexed, robots.txt check, sitemap, crawl errors, canonical issues, page speed seo, ai crawlers blocked, cloudflare blocking bots, after migration, before launch, ai readiness
 argument-hint: "[domain] [money pages, optional] [recent changes, optional]"
-version: 0.4.1
+version: 0.4.2
 ---
 
 # Technical SEO check
@@ -145,6 +145,11 @@ and URL Inspection on each money page.
   [OAI-AdsBot](https://platform.openai.com/docs/bots) reviews pages sent as ChatGPT ads.
   [AdsBot-Google](https://developers.google.com/search/docs/crawling-indexing/google-special-case-crawlers)
   ignores `User-agent: *`, so only a group that names it blocks it. Blocked = ads rejected or limited, P1.
+- **Traffic fell around a core update?** Get the rollout dates from the
+  [Search Status Dashboard](https://status.search.google.com/). Wait a full week after it ends,
+  then compare that post-rollout week with a week before it began in Search Console. Check top
+  pages and queries, split by search type. A drop during rollout alone is a hunch, not a site fix.
+  Keep checking for clear technical breaks in the meantime.
 - **One symptom, two causes**: report the one further upstream (reach, then render, then index) and mention the other.
 - **Young sites** (under about three months): slow indexing on its own is expected. Real defects still count.
 - **Backlinks and competitors** are out of scope unless a tool is connected; list them under Couldn't check.
