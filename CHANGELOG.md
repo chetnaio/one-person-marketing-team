@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.6 (2026-12-22)
+
+- Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
+
 ## 0.6.5 (2026-12-19)
 
 - `technical-seo-check` compares Search Console data before and after a core update, not during the rollout.

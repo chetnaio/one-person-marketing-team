@@ -1,7 +1,7 @@
 ---
 name: marketing-ground-rules
 description: The shared rules every skill in this pack follows (claim gate, data labels, the "observed" denominator, never auto-publish or spend, dated facts). Load it first whenever any other skill in this repo runs, or when someone asks how these skills decide what is true.
-version: 0.2.0
+version: 0.2.1
 ---
 
 # Marketing ground rules
@@ -68,6 +68,14 @@ Once `checked` plus `good-for` is in the past, the fact is stale: re-check it be
   employee or an expert who exists.
 - Before/after and result claims show typical results, not the best case.
 - Follow the platform's AI-content labels and disclose paid relationships.
+- Check local ad law, too. Under [Pennsylvania Act 99, §4](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=2026&SessInd=0&ActNum=0099),
+  ads that use AI-generated or significantly AI-modified content in a way that creates a false
+  impression about what is sold, where it comes from or whether it is authentic need a clear,
+  conspicuous AI disclosure. Fix misleading creative first. Where disclosure is required, say
+  the ad contains AI-generated or AI-modified content when it first appears, in the same medium.
+  Make the disclosure permanent or very hard to remove where technically feasible. Check the
+  placement itself; don't assume a platform label is enough. Evidently fictional, parody, satire,
+  commentary, criticism and text-only content are excepted under this rule.
 
 ## 7. Plain output
 
