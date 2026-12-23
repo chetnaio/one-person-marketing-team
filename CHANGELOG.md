@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.7 (2026-12-23)
+
+- Ground rules: disclose AI-made people in ads under New York's law and California's, which starts 1 January 2027.
+- `google-ads-campaign-build` reviews dynamic callouts, since Google can show one as a headline.
+
 ## 0.6.6 (2026-12-22)
 
 - Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.

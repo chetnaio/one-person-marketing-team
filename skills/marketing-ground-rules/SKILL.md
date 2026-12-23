@@ -1,7 +1,7 @@
 ---
 name: marketing-ground-rules
 description: The shared rules every skill in this pack follows (claim gate, data labels, the "observed" denominator, never auto-publish or spend, dated facts). Load it first whenever any other skill in this repo runs, or when someone asks how these skills decide what is true.
-version: 0.2.1
+version: 0.2.2
 ---
 
 # Marketing ground rules
@@ -76,6 +76,14 @@ Once `checked` plus `good-for` is in the past, the fact is stale: re-check it be
   Make the disclosure permanent or very hard to remove where technically feasible. Check the
   placement itself; don't assume a platform label is enough. Evidently fictional, parody, satire,
   commentary, criticism and text-only content are excepted under this rule.
+- An AI-made person in the ad needs its own disclosure in two states, misleading or not.
+  [New York](https://www.nysenate.gov/legislation/laws/GBS/396-B): say conspicuously that a synthetic
+  performer is in the ad (audio-only ads are exempt).
+  [California](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1050),
+  from 1 January 2027: when they show the product, voice the message or react to it, AI voices
+  included, use wording close to "This performance features a synthetic performer" or "No human
+  performer is depicted", where viewers will notice and read it. Both skip AI used only to translate
+  a real performer. This is a checklist, not legal advice.
 
 ## 7. Plain output
 

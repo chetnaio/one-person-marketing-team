@@ -3,7 +3,7 @@ name: google-ads-campaign-build
 description: Plans a new Google Ads campaign end to end (Search first, then Performance Max or Demand Gen when there is signal): goal and conversion setup, budget that can learn, structure by intent, keyword themes and match types, negatives from day one, RSA assets, extensions, bid strategy path and a 30-day review plan. Everything is built paused for a person to launch. Use when someone says set up Google Ads, launch a search campaign, start Google ads for my product, or plan a PMax campaign.
 when_to_use: set up google ads, new google campaign, launch search campaign, google ads plan, start pmax, google ads structure, google ads for saas
 argument-hint: "[product] [goal] [daily budget] [target CPA] [country]"
-version: 0.2.0
+version: 0.2.1
 ---
 
 # Google Ads campaign build
@@ -37,6 +37,9 @@ jobs, careers, free (unless you have a free plan), course, tutorial, what is, sa
 
 `ad-copy-variants` for 15 headlines and 4 descriptions per ad group. Sitelinks (4+), callouts, structured
 snippets, image assets and the logo. The landing page headline repeats the ad group's theme.
+Dynamic callouts, which Google writes from the site, [can show as a headline](https://support.google.com/google-ads/answer/6292940).
+Read them under Assets (filter "Added by: Google AI") and pause any that are off-brand or untrue. If the
+wording must be exact, pin your own assets to headlines 1, 2 and 3; pinning can cost performance.
 
 ## Phase 5. Bids and review plan
 
