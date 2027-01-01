@@ -3,7 +3,7 @@ name: meta-ads-campaign-build
 description: Plans a new Meta (Facebook and Instagram) campaign that can exit the learning phase: objective and optimisation event, Pixel plus Conversions API, a budget the account can judge, simple structure (one prospecting ad set with broad targeting or Advantage+, one retargeting), creative as the targeting with 3+ real concepts, naming, UTMs and a 14-day review plan. Built paused. Use when someone says set up Meta ads, launch Facebook or Instagram ads, start ads for my app, or plan an Advantage+ campaign.
 when_to_use: set up meta ads, launch facebook ads, instagram ads plan, new meta campaign, advantage plus setup, facebook ads for saas, meta ads structure
 argument-hint: "[product] [goal] [daily budget] [target CPA] [country]"
-version: 0.2.0
+version: 0.2.1
 ---
 
 # Meta Ads campaign build
@@ -17,6 +17,7 @@ Load `../marketing-ground-rules/SKILL.md` and read `./brand/` if it exists.
 - **Pixel + Conversions API** with deduplication; domain verified; aggregated events set.
 - **Learning phase** needs about 50 optimisation events in 7 days per ad set. Daily budget ≈ 50 × CPA ÷ 7 per ad set
   for full learning; below that, expect "Learning limited" and keep to one ad set.
+- **All-in ceiling?** [Meta location fees](https://www.facebook.com/business/help/1238737454289085) follow where impressions are delivered, not where you are based. They are billed on top of the media budget, even with a spend cap. Check the rates for the target markets (Türkiye: 2.5% from 1 Jan 2027, down from 5%) and reserve room for the fee before sizing the media budget. Use the remaining media budget for the learning check.
 
 ## Phase 2. Structure (simple wins)
 

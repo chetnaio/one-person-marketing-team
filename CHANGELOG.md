@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.8 (2027-01-01)
+
+- `meta-ads-campaign-build` keeps location fees outside media budgets and accounts for the lower Türkiye rate from 1 January.
+
 ## 0.6.7 (2026-12-23)
 
 - Ground rules: disclose AI-made people in ads under New York's law and California's, which starts 1 January 2027.
